@@ -1,0 +1,9232 @@
+[
+  {
+    "county": "Alcona",
+    "localUnit": "Alcona TOWNSHIP",
+    "mils": 20.5917
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Caledonia TOWNSHIP",
+    "mils": 19.5488
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Curtis TOWNSHIP",
+    "mils": 21.3474
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Greenbush TOWNSHIP",
+    "mils": 20.7963
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Gustin TOWNSHIP",
+    "mils": 20.7906
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Gustin TOWNSHIP - Lincoln",
+    "mils": 28.3353
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Harrisville",
+    "mils": 26.1464
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Harrisville TOWNSHIP",
+    "mils": 19.0736
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Hawes TOWNSHIP",
+    "mils": 21.1231
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Hawes TOWNSHIP - Lincoln",
+    "mils": 28.6678
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Haynes TOWNSHIP",
+    "mils": 18.528
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Mikado TOWNSHIP",
+    "mils": 21.6451
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Millen TOWNSHIP",
+    "mils": 21.6346
+  },
+  {
+    "county": "Alcona",
+    "localUnit": "Mitchell TOWNSHIP",
+    "mils": 19.953
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Au Train TOWNSHIP",
+    "mils": 27.5095
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Burt TOWNSHIP",
+    "mils": 30.0098
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Grand Island TOWNSHIP",
+    "mils": 26.1184
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Limestone TOWNSHIP",
+    "mils": 23.4007
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Mathias TOWNSHIP",
+    "mils": 26.1862
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Munising",
+    "mils": 41.3399
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Munising TOWNSHIP",
+    "mils": 25.8634
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Onota TOWNSHIP",
+    "mils": 25.9745
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Rock River TOWNSHIP",
+    "mils": 25.3874
+  },
+  {
+    "county": "Alger",
+    "localUnit": "Rock River TOWNSHIP - Chatham",
+    "mils": 29.2773
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Allegan",
+    "mils": 44.8748
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Allegan TOWNSHIP",
+    "mils": 33.0891
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Casco TOWNSHIP",
+    "mils": 34.6997
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Cheshire TOWNSHIP",
+    "mils": 34.3277
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Clyde TOWNSHIP",
+    "mils": 31.8573
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Dorr TOWNSHIP",
+    "mils": 35.0045
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Fennville",
+    "mils": 42.0325
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Fillmore TOWNSHIP",
+    "mils": 30.5129
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Ganges TOWNSHIP",
+    "mils": 31.1375
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Gun Plain TOWNSHIP",
+    "mils": 26.9968
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Heath TOWNSHIP",
+    "mils": 33.8228
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Holland",
+    "mils": 40.6714
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Hopkins TOWNSHIP",
+    "mils": 34.5357
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Hopkins TOWNSHIP - Hopkins",
+    "mils": 41.7554
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Laketown TOWNSHIP",
+    "mils": 29.08
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Lee TOWNSHIP",
+    "mils": 39.3173
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Leighton TOWNSHIP",
+    "mils": 31.8822
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Manlius TOWNSHIP",
+    "mils": 31.9678
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Martin TOWNSHIP",
+    "mils": 31.8028
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Martin TOWNSHIP - Martin",
+    "mils": 40.4784
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Monterey TOWNSHIP",
+    "mils": 34.2652
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Otsego",
+    "mils": 44.5964
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Otsego TOWNSHIP",
+    "mils": 33.9171
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Overisel TOWNSHIP",
+    "mils": 31.1549
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Plainwell",
+    "mils": 46.4276
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Salem TOWNSHIP",
+    "mils": 30.39
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Saugatuck",
+    "mils": 41.0892
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Saugatuck TOWNSHIP",
+    "mils": 33.1048
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "South Haven",
+    "mils": 42.8074
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Trowbridge TOWNSHIP",
+    "mils": 31.8948
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Valley TOWNSHIP",
+    "mils": 33.3049
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Village of Douglas",
+    "mils": 40.4347
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Watson TOWNSHIP",
+    "mils": 32.5173
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Wayland",
+    "mils": 44.1913
+  },
+  {
+    "county": "Allegan",
+    "localUnit": "Wayland TOWNSHIP",
+    "mils": 32.1019
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Alpena",
+    "mils": 39.3375
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Alpena TOWNSHIP",
+    "mils": 24.7156
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Green TOWNSHIP",
+    "mils": 24.6929
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Green TOWNSHIP - Hillman",
+    "mils": 31.9712
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Long Rapids TOWNSHIP",
+    "mils": 26.1502
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Maple Ridge TOWNSHIP",
+    "mils": 23.1603
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Ossineke TOWNSHIP",
+    "mils": 24.2803
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Sanborn TOWNSHIP",
+    "mils": 24.2204
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Wellington TOWNSHIP",
+    "mils": 24.4042
+  },
+  {
+    "county": "Alpena",
+    "localUnit": "Wilson TOWNSHIP",
+    "mils": 23.2452
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Banks TOWNSHIP",
+    "mils": 24.7682
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Banks TOWNSHIP - Ellsworth",
+    "mils": 38.1542
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Central Lake TOWNSHIP",
+    "mils": 24.8542
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Central Lake TOWNSHIP - Central Lake",
+    "mils": 39.873
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Chestonia TOWNSHIP",
+    "mils": 23.8536
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Custer TOWNSHIP",
+    "mils": 26.4447
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Echo TOWNSHIP",
+    "mils": 22.8995
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Elk Rapids TOWNSHIP",
+    "mils": 21.8639
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Elk Rapids TOWNSHIP - Elk Rapids",
+    "mils": 34.2869
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Forest Home TOWNSHIP",
+    "mils": 23.8689
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Forest Home TOWNSHIP - Bellaire",
+    "mils": 38.9031
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Helena TOWNSHIP",
+    "mils": 29.3394
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Jordan TOWNSHIP",
+    "mils": 24.6242
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Kearney TOWNSHIP",
+    "mils": 23.3786
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Kearney TOWNSHIP - Bellaire",
+    "mils": 38.4127
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Mancelona TOWNSHIP",
+    "mils": 25.8883
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Mancelona TOWNSHIP - Mancelona",
+    "mils": 39.9028
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Milton TOWNSHIP",
+    "mils": 21.8817
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Star TOWNSHIP",
+    "mils": 24.6782
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Torch Lake TOWNSHIP",
+    "mils": 24.9014
+  },
+  {
+    "county": "Antrim",
+    "localUnit": "Warner TOWNSHIP",
+    "mils": 21.589
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Adams TOWNSHIP",
+    "mils": 27.6099
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Arenac TOWNSHIP",
+    "mils": 28.9639
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Au Gres",
+    "mils": 44.0167
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Au Gres TOWNSHIP",
+    "mils": 32.4081
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Clayton TOWNSHIP",
+    "mils": 28.6182
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Deep River TOWNSHIP",
+    "mils": 29.6092
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Deep River TOWNSHIP - Sterling",
+    "mils": 41.7936
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 28.6249
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Mason TOWNSHIP",
+    "mils": 27.5683
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Mason TOWNSHIP - Twining",
+    "mils": 41.2822
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Moffatt TOWNSHIP",
+    "mils": 30.6275
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Omer",
+    "mils": 41.1113
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Sims TOWNSHIP",
+    "mils": 31.9069
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Standish",
+    "mils": 43.6516
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Standish TOWNSHIP",
+    "mils": 29.6338
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Turner TOWNSHIP",
+    "mils": 30.4942
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Turner TOWNSHIP - Turner",
+    "mils": 43.3726
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Turner TOWNSHIP - Twining",
+    "mils": 44.2082
+  },
+  {
+    "county": "Arenac",
+    "localUnit": "Whitney TOWNSHIP",
+    "mils": 29.412
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "Arvon TOWNSHIP",
+    "mils": 25.0751
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "Baraga TOWNSHIP",
+    "mils": 28.0797
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "Baraga TOWNSHIP - Baraga",
+    "mils": 38.3373
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "Covington TOWNSHIP",
+    "mils": 28.6675
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "L'anse TOWNSHIP",
+    "mils": 27.6816
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "L'anse TOWNSHIP - L Anse",
+    "mils": 42.0246
+  },
+  {
+    "county": "Baraga",
+    "localUnit": "Spurr TOWNSHIP",
+    "mils": 31.2197
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Assyria TOWNSHIP",
+    "mils": 29.7076
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Baltimore TOWNSHIP",
+    "mils": 22.0553
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Barry TOWNSHIP",
+    "mils": 25.3706
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Carlton TOWNSHIP",
+    "mils": 25.6808
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Carlton TOWNSHIP - Freeport",
+    "mils": 41.0061
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Castleton TOWNSHIP",
+    "mils": 26.3013
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Castleton TOWNSHIP - Nashville",
+    "mils": 39.4979
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Hastings",
+    "mils": 39.6287
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Hastings TOWNSHIP",
+    "mils": 25.0876
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Hope TOWNSHIP",
+    "mils": 23.7217
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Irving TOWNSHIP",
+    "mils": 25.5493
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Irving TOWNSHIP - Freeport",
+    "mils": 40.8746
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Johnstown TOWNSHIP",
+    "mils": 24.9071
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Maple Grove TOWNSHIP",
+    "mils": 34.0637
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Maple Grove TOWNSHIP - Nashville",
+    "mils": 40.8835
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Orangeville TOWNSHIP",
+    "mils": 23.928
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Prairieville TOWNSHIP",
+    "mils": 24.2857
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Rutland TOWNSHIP",
+    "mils": 27.2266
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Thornapple TOWNSHIP",
+    "mils": 31.1597
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Thornapple TOWNSHIP - Middleville",
+    "mils": 46.2927
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Woodland TOWNSHIP",
+    "mils": 27.7424
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Woodland TOWNSHIP - Woodland",
+    "mils": 39.9972
+  },
+  {
+    "county": "Barry",
+    "localUnit": "Yankee Springs TOWNSHIP",
+    "mils": 22.5233
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Auburn",
+    "mils": 47.7563
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Bangor TOWNSHIP",
+    "mils": 35.2048
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Bay City",
+    "mils": 46.962
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Beaver TOWNSHIP",
+    "mils": 34.7403
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Essexville",
+    "mils": 49.2545
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Frankenlust TOWNSHIP",
+    "mils": 32.8158
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Fraser TOWNSHIP",
+    "mils": 37.9329
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Garfield TOWNSHIP",
+    "mils": 34.4936
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Gibson TOWNSHIP",
+    "mils": 32.8081
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Hampton TOWNSHIP",
+    "mils": 38.0443
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Kawkawlin TOWNSHIP",
+    "mils": 32.2373
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Merritt TOWNSHIP",
+    "mils": 32.7785
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Midland",
+    "mils": 45.4058
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Monitor TOWNSHIP",
+    "mils": 34.1758
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Mt Forest TOWNSHIP",
+    "mils": 33.0991
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Pinconning",
+    "mils": 47.0362
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Pinconning TOWNSHIP",
+    "mils": 30.9031
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Portsmouth TOWNSHIP",
+    "mils": 35.9176
+  },
+  {
+    "county": "Bay",
+    "localUnit": "Williams TOWNSHIP",
+    "mils": 37.5721
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Almira TOWNSHIP",
+    "mils": 23.6446
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Almira TOWNSHIP - Lake Ann",
+    "mils": 25.0196
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Benzonia TOWNSHIP",
+    "mils": 25.3915
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Benzonia TOWNSHIP - Benzonia",
+    "mils": 37.5125
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Benzonia TOWNSHIP - Beulah",
+    "mils": 33.2285
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Blaine TOWNSHIP",
+    "mils": 22.8473
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Colfax TOWNSHIP",
+    "mils": 23.4183
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Colfax TOWNSHIP - Thompsonville",
+    "mils": 29.474
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Crystal Lake TOWNSHIP",
+    "mils": 22.103
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Frankfort",
+    "mils": 39.2237
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Gilmore TOWNSHIP",
+    "mils": 24.1057
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Gilmore TOWNSHIP - Elberta",
+    "mils": 36.7482
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Homestead TOWNSHIP",
+    "mils": 23.6132
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Homestead TOWNSHIP - Honor",
+    "mils": 30.7968
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Inland TOWNSHIP",
+    "mils": 25.428
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Joyfield TOWNSHIP",
+    "mils": 21.7074
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 21.6244
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Platte TOWNSHIP",
+    "mils": 23.0601
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Weldon TOWNSHIP",
+    "mils": 22.7968
+  },
+  {
+    "county": "Benzie",
+    "localUnit": "Weldon TOWNSHIP - Thompsonville",
+    "mils": 28.8526
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Bainbridge TOWNSHIP",
+    "mils": 19.779
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Baroda TOWNSHIP",
+    "mils": 27.091
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Baroda TOWNSHIP - Baroda",
+    "mils": 39.2203
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Benton Harbor",
+    "mils": 44.5219
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Benton TOWNSHIP",
+    "mils": 32.3047
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Berrien TOWNSHIP",
+    "mils": 22.0512
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Berrien TOWNSHIP - Berrien Springs",
+    "mils": 35.7706
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Berrien TOWNSHIP - Eau Claire",
+    "mils": 35.3091
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Bertrand TOWNSHIP",
+    "mils": 24.1546
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Bridgman",
+    "mils": 34.3023
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Buchanan",
+    "mils": 38.8744
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Buchanan TOWNSHIP",
+    "mils": 23.0667
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Chikaming TOWNSHIP",
+    "mils": 21.0079
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Coloma",
+    "mils": 39.2755
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Coloma TOWNSHIP",
+    "mils": 29.7111
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Galien TOWNSHIP",
+    "mils": 24.0514
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Galien TOWNSHIP - Galien",
+    "mils": 29.223
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Hagar TOWNSHIP",
+    "mils": 21.4302
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 21.4799
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 24.8268
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Lincoln TOWNSHIP - Stevensville",
+    "mils": 37.0166
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "New Buffalo",
+    "mils": 27.6541
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "New Buffalo TOWNSHIP",
+    "mils": 20.2428
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "New Buffalo TOWNSHIP - Grand Beach",
+    "mils": 26.0541
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "New Buffalo TOWNSHIP - Michiana",
+    "mils": 28.9306
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Niles",
+    "mils": 36.8999
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Niles TOWNSHIP",
+    "mils": 28.9544
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Oronoko TOWNSHIP",
+    "mils": 25.4367
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Oronoko TOWNSHIP - Berrien Springs",
+    "mils": 39.1561
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Pipestone TOWNSHIP",
+    "mils": 21.4329
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Pipestone TOWNSHIP - Eau Claire",
+    "mils": 35.4988
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Royalton TOWNSHIP",
+    "mils": 22.638
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Saint Joseph",
+    "mils": 37.6834
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Saint Joseph TOWNSHIP",
+    "mils": 28.967
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Saint Joseph TOWNSHIP - Shoreham",
+    "mils": 32.0703
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Sodus TOWNSHIP",
+    "mils": 23.8853
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Three Oaks TOWNSHIP",
+    "mils": 24.0681
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Three Oaks TOWNSHIP - Three Oaks",
+    "mils": 35.6885
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Watervliet",
+    "mils": 46.2326
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Watervliet TOWNSHIP",
+    "mils": 27.8974
+  },
+  {
+    "county": "Berrien",
+    "localUnit": "Weesaw TOWNSHIP",
+    "mils": 23.1486
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Algansee TOWNSHIP",
+    "mils": 26.75
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Batavia TOWNSHIP",
+    "mils": 26.9512
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Bethel TOWNSHIP",
+    "mils": 27.1284
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Bronson",
+    "mils": 42.0446
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Bronson TOWNSHIP",
+    "mils": 27.3303
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Butler TOWNSHIP",
+    "mils": 26.829
+  },
+  {
+    "county": "Branch",
+    "localUnit": "California TOWNSHIP",
+    "mils": 23.8732
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Coldwater",
+    "mils": 39.9509
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Coldwater TOWNSHIP",
+    "mils": 26.9819
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Gilead TOWNSHIP",
+    "mils": 27.823
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Girard TOWNSHIP",
+    "mils": 26.9467
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Kinderhook TOWNSHIP",
+    "mils": 26.751
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Matteson TOWNSHIP",
+    "mils": 27.1536
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Noble TOWNSHIP",
+    "mils": 26.7361
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Ovid TOWNSHIP",
+    "mils": 26.1571
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Quincy TOWNSHIP",
+    "mils": 28.233
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Quincy TOWNSHIP - Quincy",
+    "mils": 44.5613
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Sherwood TOWNSHIP",
+    "mils": 29.1106
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Sherwood TOWNSHIP - Sherwood",
+    "mils": 37.6847
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Union TOWNSHIP",
+    "mils": 28.0082
+  },
+  {
+    "county": "Branch",
+    "localUnit": "Union TOWNSHIP - Union City",
+    "mils": 42.6877
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Albion",
+    "mils": 49.6848
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Albion TOWNSHIP",
+    "mils": 38.249
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Athens TOWNSHIP",
+    "mils": 30.9329
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Athens TOWNSHIP - Athens",
+    "mils": 40.3194
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Battle Creek",
+    "mils": 51.7797
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Bedford TOWNSHIP",
+    "mils": 40.6364
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Burlington TOWNSHIP",
+    "mils": 31.6009
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Burlington TOWNSHIP - Burlington",
+    "mils": 42.7487
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Burlington TOWNSHIP - Union City",
+    "mils": 44.0964
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Clarence TOWNSHIP",
+    "mils": 30.7223
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Clarendon TOWNSHIP",
+    "mils": 34.4948
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Convis TOWNSHIP",
+    "mils": 29.6498
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Eckford TOWNSHIP",
+    "mils": 34.9913
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Emmett TOWNSHIP",
+    "mils": 40.3436
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Fredonia TOWNSHIP",
+    "mils": 36.6092
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Homer TOWNSHIP",
+    "mils": 34.2018
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Homer TOWNSHIP - Homer",
+    "mils": 49.2474
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Lee TOWNSHIP",
+    "mils": 30.3329
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Leroy TOWNSHIP",
+    "mils": 28.9625
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Marengo TOWNSHIP",
+    "mils": 34.1284
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Marshall",
+    "mils": 55.7044
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Marshall TOWNSHIP",
+    "mils": 35.8455
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Newton TOWNSHIP",
+    "mils": 30.4147
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Pennfield TOWNSHIP",
+    "mils": 40.6949
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Sheridan TOWNSHIP",
+    "mils": 35.0536
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Springfield",
+    "mils": 50.855
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Tekonsha TOWNSHIP",
+    "mils": 35.1132
+  },
+  {
+    "county": "Calhoun",
+    "localUnit": "Tekonsha TOWNSHIP - Tekonsha",
+    "mils": 45.2999
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Calvin TOWNSHIP",
+    "mils": 22.5872
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Dowagiac",
+    "mils": 42.5145
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Howard TOWNSHIP",
+    "mils": 24.7277
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Jefferson TOWNSHIP",
+    "mils": 25.7161
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Lagrange TOWNSHIP",
+    "mils": 25.01
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Lagrange TOWNSHIP - Cassopolis",
+    "mils": 41.7053
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Marcellus TOWNSHIP",
+    "mils": 30.3216
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Marcellus TOWNSHIP - Marcellus",
+    "mils": 42.9784
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Mason TOWNSHIP",
+    "mils": 27.7369
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Milton TOWNSHIP",
+    "mils": 24.3854
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Newberg TOWNSHIP",
+    "mils": 25.8226
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Niles",
+    "mils": 38.0203
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Ontwa TOWNSHIP",
+    "mils": 26.5935
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Ontwa TOWNSHIP - Edwardsburg",
+    "mils": 34.0884
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Penn TOWNSHIP",
+    "mils": 23.5695
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Penn TOWNSHIP - Cassopolis",
+    "mils": 40.2648
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Penn TOWNSHIP - Vandalia",
+    "mils": 40.8968
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Pokagon TOWNSHIP",
+    "mils": 22.4604
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Porter TOWNSHIP",
+    "mils": 24.5632
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Silver Creek TOWNSHIP",
+    "mils": 25.3837
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Volinia TOWNSHIP",
+    "mils": 36.3941
+  },
+  {
+    "county": "Cass",
+    "localUnit": "Wayne TOWNSHIP",
+    "mils": 23.712
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Bay TOWNSHIP",
+    "mils": 23.945
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Boyne City",
+    "mils": 38.3217
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Boyne Valley TOWNSHIP",
+    "mils": 25.674
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Boyne Valley TOWNSHIP - Boyne Falls",
+    "mils": 32.8581
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Chandler TOWNSHIP",
+    "mils": 22.9559
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Charlevoix",
+    "mils": 34.2296
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Charlevoix TOWNSHIP",
+    "mils": 26.8071
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "East Jordan",
+    "mils": 42.3561
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Evangeline TOWNSHIP",
+    "mils": 25.8932
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Eveline TOWNSHIP",
+    "mils": 24.9141
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Hayes TOWNSHIP",
+    "mils": 25.8627
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Hudson TOWNSHIP",
+    "mils": 23.9152
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Marion TOWNSHIP",
+    "mils": 25.029
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Melrose TOWNSHIP",
+    "mils": 25.8546
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Norwood TOWNSHIP",
+    "mils": 26.0948
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Peaine TOWNSHIP",
+    "mils": 32.5937
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Saint James TOWNSHIP",
+    "mils": 35.6777
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "South Arm TOWNSHIP",
+    "mils": 25.0408
+  },
+  {
+    "county": "Charlevoix",
+    "localUnit": "Wilson TOWNSHIP",
+    "mils": 26.5035
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Aloha TOWNSHIP",
+    "mils": 22.8293
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Beaugrand TOWNSHIP",
+    "mils": 23.8706
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Benton TOWNSHIP",
+    "mils": 20.8209
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Burt TOWNSHIP",
+    "mils": 23.7153
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Cheboygan",
+    "mils": 41.0459
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Ellis TOWNSHIP",
+    "mils": 21.2899
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Forest TOWNSHIP",
+    "mils": 19.1475
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 21.8093
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Hebron TOWNSHIP",
+    "mils": 23.8841
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Inverness TOWNSHIP",
+    "mils": 22.835
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Koehler TOWNSHIP",
+    "mils": 22.0271
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Mackinaw TOWNSHIP",
+    "mils": 18.4235
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Mackinaw TOWNSHIP - Mackinaw City",
+    "mils": 35.2518
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Mentor TOWNSHIP",
+    "mils": 19.8504
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Mullett TOWNSHIP",
+    "mils": 22.2206
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Munro TOWNSHIP",
+    "mils": 22.5154
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Nunda TOWNSHIP",
+    "mils": 23.1958
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Nunda TOWNSHIP - Wolverine",
+    "mils": 34.9074
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Tuscarora TOWNSHIP",
+    "mils": 25.4644
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Walker TOWNSHIP",
+    "mils": 20.231
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Waverly TOWNSHIP",
+    "mils": 19.4295
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Wilmot TOWNSHIP",
+    "mils": 21.1489
+  },
+  {
+    "county": "Cheboygan",
+    "localUnit": "Wilmot TOWNSHIP - Wolverine",
+    "mils": 35.261
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Bay Mills TOWNSHIP",
+    "mils": 22.0267
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Bruce TOWNSHIP",
+    "mils": 29.936
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Chippewa TOWNSHIP",
+    "mils": 22.9035
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Dafter TOWNSHIP",
+    "mils": 24.9235
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Detour TOWNSHIP",
+    "mils": 25.2096
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Detour TOWNSHIP - De Tour",
+    "mils": 33.9808
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Drummond TOWNSHIP",
+    "mils": 25.687
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Hulbert TOWNSHIP",
+    "mils": 30.3493
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Kinross TOWNSHIP",
+    "mils": 32.5047
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Pickford TOWNSHIP",
+    "mils": 32.0172
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Raber TOWNSHIP",
+    "mils": 26.3091
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Rudyard TOWNSHIP",
+    "mils": 30.5635
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Sault Sainte Marie",
+    "mils": 44.0257
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Soo TOWNSHIP",
+    "mils": 21.6267
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Sugar Island TOWNSHIP",
+    "mils": 30.7951
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Superior TOWNSHIP",
+    "mils": 22.9035
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Trout Lake TOWNSHIP",
+    "mils": 25.9756
+  },
+  {
+    "county": "Chippewa",
+    "localUnit": "Whitefish TOWNSHIP",
+    "mils": 28.6526
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Arthur TOWNSHIP",
+    "mils": 23.9844
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Clare",
+    "mils": 43.8747
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Franklin TOWNSHIP",
+    "mils": 23.4314
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Freeman TOWNSHIP",
+    "mils": 24.7469
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Frost TOWNSHIP",
+    "mils": 24.9096
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Garfield TOWNSHIP",
+    "mils": 25.3046
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 24.2748
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Greenwood TOWNSHIP",
+    "mils": 24.5103
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Hamilton TOWNSHIP",
+    "mils": 19.9631
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Harrison",
+    "mils": 38.1636
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Hatton TOWNSHIP",
+    "mils": 21.2657
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Hayes TOWNSHIP",
+    "mils": 24.8497
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 26.8481
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Redding TOWNSHIP",
+    "mils": 24.7373
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Sheridan TOWNSHIP",
+    "mils": 20.9895
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Summerfield TOWNSHIP",
+    "mils": 24.945
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Surrey TOWNSHIP",
+    "mils": 26.7052
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Surrey TOWNSHIP - Farwell",
+    "mils": 40.3098
+  },
+  {
+    "county": "Clare",
+    "localUnit": "Winterfield TOWNSHIP",
+    "mils": 23.9786
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Bath TOWNSHIP",
+    "mils": 37.376
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Bengal TOWNSHIP",
+    "mils": 30.1635
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Bingham TOWNSHIP",
+    "mils": 28.0661
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Dallas TOWNSHIP",
+    "mils": 26.963
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Dallas TOWNSHIP - Fowler",
+    "mils": 35.043
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Dewitt",
+    "mils": 45.2351
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Dewitt TOWNSHIP",
+    "mils": 36.5364
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Duplain TOWNSHIP",
+    "mils": 31.3529
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Duplain TOWNSHIP - Elsie",
+    "mils": 44.8668
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Eagle TOWNSHIP",
+    "mils": 34.1736
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Eagle TOWNSHIP - Eagle",
+    "mils": 36.5384
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "East Lansing",
+    "mils": 47.9065
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Essex TOWNSHIP",
+    "mils": 26.1948
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Essex TOWNSHIP - Maple Rapids",
+    "mils": 38.1313
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Grand Ledge",
+    "mils": 45.9466
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Greenbush TOWNSHIP",
+    "mils": 27.1174
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Lansing",
+    "mils": 54.4807
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Lebanon TOWNSHIP",
+    "mils": 26.6499
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Lebanon TOWNSHIP - Hubbardston",
+    "mils": 36.7499
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Olive TOWNSHIP",
+    "mils": 30.0662
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Ovid",
+    "mils": 42.8728
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Ovid TOWNSHIP",
+    "mils": 29.1416
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Riley TOWNSHIP",
+    "mils": 26.7023
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "St Johns",
+    "mils": 39.2269
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Victor TOWNSHIP",
+    "mils": 33.0508
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Watertown TOWNSHIP",
+    "mils": 38.005
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Westphalia TOWNSHIP",
+    "mils": 32.6134
+  },
+  {
+    "county": "Clinton",
+    "localUnit": "Westphalia TOWNSHIP - Westphalia",
+    "mils": 38.1331
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "Beaver Creek TOWNSHIP",
+    "mils": 25.809
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "Frederic TOWNSHIP",
+    "mils": 31.7674
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "Grayling",
+    "mils": 42.9801
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "Grayling TOWNSHIP",
+    "mils": 26.8456
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "Lovells TOWNSHIP",
+    "mils": 26.4597
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "Maple Forest TOWNSHIP",
+    "mils": 26.7161
+  },
+  {
+    "county": "Crawford",
+    "localUnit": "South Branch TOWNSHIP",
+    "mils": 30.319
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Baldwin TOWNSHIP",
+    "mils": 25.5955
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Bark River TOWNSHIP",
+    "mils": 25.5853
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Bay De Noc TOWNSHIP",
+    "mils": 30.3554
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Brampton TOWNSHIP",
+    "mils": 28.8167
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Cornell TOWNSHIP",
+    "mils": 27.5677
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Ensign TOWNSHIP",
+    "mils": 29.8588
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Escanaba",
+    "mils": 41.9884
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Escanaba TOWNSHIP",
+    "mils": 27.8476
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Fairbanks TOWNSHIP",
+    "mils": 24.3921
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Ford River TOWNSHIP",
+    "mils": 24.9984
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Garden TOWNSHIP",
+    "mils": 26.3635
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Garden TOWNSHIP - Garden",
+    "mils": 33.0368
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Gladstone",
+    "mils": 42.7393
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Maple Ridge TOWNSHIP",
+    "mils": 23.4914
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Masonville TOWNSHIP",
+    "mils": 29.5942
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Nahma TOWNSHIP",
+    "mils": 24.6225
+  },
+  {
+    "county": "Delta",
+    "localUnit": "Wells TOWNSHIP",
+    "mils": 23.766
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Breen TOWNSHIP",
+    "mils": 25.4648
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Breitung TOWNSHIP",
+    "mils": 24.1888
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Felch TOWNSHIP",
+    "mils": 24.5253
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Iron Mountain",
+    "mils": 41.5422
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Kingsford",
+    "mils": 40.6888
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Norway",
+    "mils": 39.8726
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Norway TOWNSHIP",
+    "mils": 26.5997
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Sagola TOWNSHIP",
+    "mils": 25.4308
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "Waucedah TOWNSHIP",
+    "mils": 26.5893
+  },
+  {
+    "county": "Dickinson",
+    "localUnit": "West Branch TOWNSHIP",
+    "mils": 23.0342
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Bellevue TOWNSHIP",
+    "mils": 32.0116
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Bellevue TOWNSHIP - Bellevue",
+    "mils": 44.1596
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Benton TOWNSHIP",
+    "mils": 31.9074
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Brookfield TOWNSHIP",
+    "mils": 29.3664
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Carmel TOWNSHIP",
+    "mils": 30.767
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Charlotte",
+    "mils": 49.1759
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Chester TOWNSHIP",
+    "mils": 29.1486
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Delta TOWNSHIP",
+    "mils": 39.6444
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Eaton Rapids",
+    "mils": 39.9449
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Eaton Rapids TOWNSHIP",
+    "mils": 30.3921
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Eaton TOWNSHIP",
+    "mils": 29.6713
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Grand Ledge",
+    "mils": 48.2383
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Hamlin TOWNSHIP",
+    "mils": 31.2601
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Kalamo TOWNSHIP",
+    "mils": 30.8938
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Lansing",
+    "mils": 58.8818
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Olivet",
+    "mils": 47.843
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Oneida TOWNSHIP",
+    "mils": 35.6271
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Potterville",
+    "mils": 42.0743
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Roxand TOWNSHIP",
+    "mils": 32.0826
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Roxand TOWNSHIP - Mulliken",
+    "mils": 39.363
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Sunfield TOWNSHIP",
+    "mils": 27.7711
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Sunfield TOWNSHIP - Sunfield",
+    "mils": 40.2711
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Vermontville TOWNSHIP",
+    "mils": 27.6737
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Vermontville TOWNSHIP - Vermontville",
+    "mils": 43.3675
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Walton TOWNSHIP",
+    "mils": 32.0098
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Windsor TOWNSHIP",
+    "mils": 32.6942
+  },
+  {
+    "county": "Eaton",
+    "localUnit": "Windsor TOWNSHIP - Dimondale",
+    "mils": 48.2045
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Bear Creek TOWNSHIP",
+    "mils": 24.7085
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Bliss TOWNSHIP",
+    "mils": 22.153
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Carp Lake TOWNSHIP",
+    "mils": 20.7947
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Center TOWNSHIP",
+    "mils": 23.0585
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Cross Village TOWNSHIP",
+    "mils": 24.7361
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Friendship TOWNSHIP",
+    "mils": 24.5026
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Harbor Springs",
+    "mils": 29.6774
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Little Traverse TOWNSHIP",
+    "mils": 24.1083
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Littlefield TOWNSHIP",
+    "mils": 24.4872
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Littlefield TOWNSHIP - Alanson",
+    "mils": 37.42
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Maple River TOWNSHIP",
+    "mils": 22.7386
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Maple River TOWNSHIP - Pellston",
+    "mils": 30.7823
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "McKinley TOWNSHIP",
+    "mils": 22.1631
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "McKinley TOWNSHIP - Pellston",
+    "mils": 31.2604
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Petoskey",
+    "mils": 34.4942
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Pleasantview TOWNSHIP",
+    "mils": 23.806
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Readmond TOWNSHIP",
+    "mils": 26.7254
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Resort TOWNSHIP",
+    "mils": 23.1938
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Springvale TOWNSHIP",
+    "mils": 26.262
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Wawatam TOWNSHIP",
+    "mils": 19.0486
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "Wawatam TOWNSHIP - Mackinaw City",
+    "mils": 35.8769
+  },
+  {
+    "county": "Emmet",
+    "localUnit": "West Traverse TOWNSHIP",
+    "mils": 23.4359
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Argentine TOWNSHIP",
+    "mils": 28.1643
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Atlas TOWNSHIP",
+    "mils": 35.8096
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Atlas TOWNSHIP - Goodrich",
+    "mils": 43.6656
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Burton",
+    "mils": 42.4846
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Clayton TOWNSHIP",
+    "mils": 38.4434
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Clayton TOWNSHIP - Lennon",
+    "mils": 48.97
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Clio",
+    "mils": 47.4208
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Davison",
+    "mils": 46.2414
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Davison TOWNSHIP",
+    "mils": 34.3526
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Fenton",
+    "mils": 45.3379
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Fenton TOWNSHIP",
+    "mils": 32.537
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Flint",
+    "mils": 53.9197
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Flint TOWNSHIP",
+    "mils": 39.5853
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Flushing",
+    "mils": 41.8538
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Flushing TOWNSHIP",
+    "mils": 33.6314
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Forest TOWNSHIP",
+    "mils": 28.9241
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Forest TOWNSHIP - Otisville",
+    "mils": 44.8844
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Forest TOWNSHIP - Otter Lake",
+    "mils": 40.5136
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Gaines TOWNSHIP",
+    "mils": 34.5303
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Gaines TOWNSHIP - Gaines",
+    "mils": 47.6618
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Genesee TOWNSHIP",
+    "mils": 39.4869
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Genesee TOWNSHIP - (BCHRMETRO)",
+    "mils": 43.0558
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Grand Blanc",
+    "mils": 44.8621
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Grand Blanc TOWNSHIP",
+    "mils": 40.7339
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Linden",
+    "mils": 46.7631
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Montrose",
+    "mils": 53.9755
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Montrose TOWNSHIP",
+    "mils": 34.2275
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Mount Morris",
+    "mils": 49.408
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Mount Morris TOWNSHIP",
+    "mils": 50.6568
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Mundy TOWNSHIP",
+    "mils": 34.6811
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Richfield TOWNSHIP",
+    "mils": 33.5647
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Swartz Creek",
+    "mils": 47.8328
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Thetford TOWNSHIP",
+    "mils": 30.8294
+  },
+  {
+    "county": "Genesee",
+    "localUnit": "Vienna TOWNSHIP",
+    "mils": 31.6317
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Beaverton",
+    "mils": 44.9199
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Beaverton TOWNSHIP",
+    "mils": 30.0254
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Bentley TOWNSHIP",
+    "mils": 30.3995
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Billings TOWNSHIP",
+    "mils": 30.0315
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Bourret TOWNSHIP",
+    "mils": 29.6581
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Buckeye TOWNSHIP",
+    "mils": 29.0121
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Butman TOWNSHIP",
+    "mils": 26.8284
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Clement TOWNSHIP",
+    "mils": 29.2694
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Gladwin",
+    "mils": 41.5919
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Gladwin TOWNSHIP",
+    "mils": 25.7113
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Grim TOWNSHIP",
+    "mils": 26.4877
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Grout TOWNSHIP",
+    "mils": 27.7451
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Hay TOWNSHIP",
+    "mils": 29.4206
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Sage TOWNSHIP",
+    "mils": 25.5798
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Secord TOWNSHIP",
+    "mils": 26.7085
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 25.6927
+  },
+  {
+    "county": "Gladwin",
+    "localUnit": "Tobacco TOWNSHIP",
+    "mils": 29.1953
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Bessemer",
+    "mils": 41.9337
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Bessemer TOWNSHIP",
+    "mils": 33.009
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Erwin TOWNSHIP",
+    "mils": 29.1795
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Ironwood",
+    "mils": 53.9018
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Ironwood TOWNSHIP",
+    "mils": 29.2288
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Marenisco TOWNSHIP",
+    "mils": 32.8881
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Wakefield",
+    "mils": 46.3881
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Wakefield TOWNSHIP",
+    "mils": 27.4926
+  },
+  {
+    "county": "Gogebic",
+    "localUnit": "Watersmeet TOWNSHIP",
+    "mils": 27.0646
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Acme TOWNSHIP",
+    "mils": 25.6969
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Blair TOWNSHIP",
+    "mils": 24.7201
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "East Bay TOWNSHIP",
+    "mils": 26.9451
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Fife Lake TOWNSHIP",
+    "mils": 27.3
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Fife Lake TOWNSHIP - Fife Lake",
+    "mils": 35.8957
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Garfield TOWNSHIP",
+    "mils": 26.8482
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 25.5217
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Green Lake TOWNSHIP",
+    "mils": 27.51
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Long Lake TOWNSHIP",
+    "mils": 25.822
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Mayfield TOWNSHIP",
+    "mils": 26.4144
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Paradise TOWNSHIP",
+    "mils": 23.6144
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Paradise TOWNSHIP - Kingsley",
+    "mils": 32.6895
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Peninsula TOWNSHIP",
+    "mils": 27.8471
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Traverse City",
+    "mils": 37.4752
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Union TOWNSHIP",
+    "mils": 22.3991
+  },
+  {
+    "county": "Grand Traverse",
+    "localUnit": "Whitewater TOWNSHIP",
+    "mils": 24.2778
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Alma",
+    "mils": 47.7154
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Arcada TOWNSHIP",
+    "mils": 29.4666
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Bethany TOWNSHIP",
+    "mils": 24.9182
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Elba TOWNSHIP",
+    "mils": 32.615
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Elba TOWNSHIP - Ashley",
+    "mils": 43.8446
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Emerson TOWNSHIP",
+    "mils": 31.2559
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Fulton TOWNSHIP",
+    "mils": 28.1767
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Fulton TOWNSHIP - Perrinton",
+    "mils": 37.7576
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Hamilton TOWNSHIP",
+    "mils": 32.616
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Ithaca",
+    "mils": 43.3307
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Lafayette TOWNSHIP",
+    "mils": 28.158
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "New Haven TOWNSHIP",
+    "mils": 28.1325
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Newark TOWNSHIP",
+    "mils": 28.3133
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "North Shade TOWNSHIP",
+    "mils": 27.8319
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "North Star TOWNSHIP",
+    "mils": 32.4851
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Pine River TOWNSHIP",
+    "mils": 29.978
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Seville TOWNSHIP",
+    "mils": 30.0627
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "St Louis",
+    "mils": 43.4664
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Sumner TOWNSHIP",
+    "mils": 30.6216
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Washington TOWNSHIP",
+    "mils": 32.6367
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Wheeler TOWNSHIP",
+    "mils": 28.5832
+  },
+  {
+    "county": "Gratiot",
+    "localUnit": "Wheeler TOWNSHIP - Breckenridge",
+    "mils": 45.9251
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Adams TOWNSHIP",
+    "mils": 23.0031
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Adams TOWNSHIP - North Adams",
+    "mils": 31.3018
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Allen TOWNSHIP",
+    "mils": 22.992
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Allen TOWNSHIP - Allen",
+    "mils": 31.571
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Amboy TOWNSHIP",
+    "mils": 22.6091
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Cambria TOWNSHIP",
+    "mils": 22.5837
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Camden TOWNSHIP",
+    "mils": 24.0684
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Camden TOWNSHIP - Camden",
+    "mils": 32.4373
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Camden TOWNSHIP - Montgomery",
+    "mils": 32.2185
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Fayette TOWNSHIP",
+    "mils": 23.1005
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Hillsdale",
+    "mils": 41.636
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Hillsdale TOWNSHIP",
+    "mils": 22.5228
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Jefferson TOWNSHIP",
+    "mils": 22.7696
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Jonesville",
+    "mils": 44.9466
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Litchfield",
+    "mils": 34.421
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Litchfield TOWNSHIP",
+    "mils": 36.0356
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Moscow TOWNSHIP",
+    "mils": 26.7843
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Pittsford TOWNSHIP",
+    "mils": 26.3984
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Ransom TOWNSHIP",
+    "mils": 22.7561
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Reading",
+    "mils": 37.4847
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Reading TOWNSHIP",
+    "mils": 26.6579
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Scipio TOWNSHIP",
+    "mils": 28.1918
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Somerset TOWNSHIP",
+    "mils": 26.445
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Wheatland TOWNSHIP",
+    "mils": 24.9992
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Woodbridge TOWNSHIP",
+    "mils": 23.4534
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Wright TOWNSHIP",
+    "mils": 31.1902
+  },
+  {
+    "county": "Hillsdale",
+    "localUnit": "Wright TOWNSHIP - Waldron",
+    "mils": 40.2744
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Adams TOWNSHIP",
+    "mils": 33.6063
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Adams TOWNSHIP - South Range",
+    "mils": 48.8703
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Calumet TOWNSHIP",
+    "mils": 30.6073
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Calumet TOWNSHIP - Calumet",
+    "mils": 45.2974
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Calumet TOWNSHIP - Copper City",
+    "mils": 35.5097
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Calumet TOWNSHIP - Laurium",
+    "mils": 49.4702
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Chassell TOWNSHIP",
+    "mils": 24.4114
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Duncan TOWNSHIP",
+    "mils": 30.0297
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Elm River TOWNSHIP",
+    "mils": 25.669
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Franklin TOWNSHIP",
+    "mils": 30.8161
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Hancock",
+    "mils": 41.9548
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Hancock TOWNSHIP",
+    "mils": 28.9362
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Houghton",
+    "mils": 47.559
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Laird TOWNSHIP",
+    "mils": 28.2612
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Osceola TOWNSHIP",
+    "mils": 29.1115
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Portage TOWNSHIP",
+    "mils": 29.0369
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Quincy TOWNSHIP",
+    "mils": 30.3547
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Schoolcraft TOWNSHIP",
+    "mils": 29.2796
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Schoolcraft TOWNSHIP - Lake Linden",
+    "mils": 44.0851
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Stanton TOWNSHIP",
+    "mils": 26.9745
+  },
+  {
+    "county": "Houghton",
+    "localUnit": "Torch Lake TOWNSHIP",
+    "mils": 28.2149
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Bad Axe",
+    "mils": 44.003
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Bingham TOWNSHIP",
+    "mils": 27.8114
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Bingham TOWNSHIP - Ubly",
+    "mils": 41.9305
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Bloomfield TOWNSHIP",
+    "mils": 26.9714
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Brookfield TOWNSHIP",
+    "mils": 29.3697
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Brookfield TOWNSHIP - Owendale",
+    "mils": 48.0387
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Caseville",
+    "mils": 38.8852
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Caseville TOWNSHIP",
+    "mils": 25.7843
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Chandler TOWNSHIP",
+    "mils": 29.6604
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Colfax TOWNSHIP",
+    "mils": 29.8886
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Dwight TOWNSHIP",
+    "mils": 25.3232
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Dwight TOWNSHIP - Kinde",
+    "mils": 40.4232
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Fair Haven TOWNSHIP",
+    "mils": 29.0788
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Gore TOWNSHIP",
+    "mils": 24.5441
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 28.8315
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Harbor Beach",
+    "mils": 38.1312
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Hume TOWNSHIP",
+    "mils": 25.1811
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Huron TOWNSHIP",
+    "mils": 24.6411
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 25.1043
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 30.1547
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Lincoln TOWNSHIP - Kinde",
+    "mils": 40.4572
+  },
+  {
+    "county": "Huron",
+    "localUnit": "McKinley TOWNSHIP",
+    "mils": 31.853
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Meade TOWNSHIP",
+    "mils": 30.0337
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Meade TOWNSHIP - Kinde",
+    "mils": 40.3362
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Oliver TOWNSHIP",
+    "mils": 27.1207
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Oliver TOWNSHIP - Elkton",
+    "mils": 44.7619
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Paris TOWNSHIP",
+    "mils": 24.8098
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Pointe Aux Barques TOWNSHIP",
+    "mils": 29.6933
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Port Austin TOWNSHIP",
+    "mils": 24.0803
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Port Austin TOWNSHIP - Port Austin",
+    "mils": 35.4518
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Rubicon TOWNSHIP",
+    "mils": 26.2295
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Rubicon TOWNSHIP - Port Hope",
+    "mils": 34.1303
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Sand Beach TOWNSHIP",
+    "mils": 26.8193
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Sebewaing TOWNSHIP",
+    "mils": 29.0613
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Sebewaing TOWNSHIP - Sebewaing",
+    "mils": 46.3075
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Sheridan TOWNSHIP",
+    "mils": 27.4899
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 28.1004
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Sigel TOWNSHIP",
+    "mils": 27.3692
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Verona TOWNSHIP",
+    "mils": 28.5101
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Winsor TOWNSHIP",
+    "mils": 26.9035
+  },
+  {
+    "county": "Huron",
+    "localUnit": "Winsor TOWNSHIP - Pigeon",
+    "mils": 49.4265
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Alaiedon TOWNSHIP",
+    "mils": 38.1442
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Aurelius TOWNSHIP",
+    "mils": 34.9382
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Bunker Hill TOWNSHIP",
+    "mils": 41.6201
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Delhi TOWNSHIP",
+    "mils": 45.3925
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "East Lansing",
+    "mils": 56.2869
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Ingham TOWNSHIP",
+    "mils": 42.5068
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Ingham TOWNSHIP - Dansville",
+    "mils": 50.7619
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Lansing",
+    "mils": 64.7747
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Lansing TOWNSHIP",
+    "mils": 51.7386
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Leroy TOWNSHIP",
+    "mils": 43.0716
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Leroy TOWNSHIP - Webberville",
+    "mils": 58.7483
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Leslie",
+    "mils": 52.0687
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Leslie TOWNSHIP",
+    "mils": 40.9209
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Locke TOWNSHIP",
+    "mils": 37.4479
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Mason",
+    "mils": 53.925
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Meridian TOWNSHIP",
+    "mils": 51.5116
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Onondaga TOWNSHIP",
+    "mils": 35.5274
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Stockbridge TOWNSHIP",
+    "mils": 41.4179
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Stockbridge TOWNSHIP - Stockbridge",
+    "mils": 53.017
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Vevay TOWNSHIP",
+    "mils": 40.0126
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Wheatfield TOWNSHIP",
+    "mils": 42.7977
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "White Oak TOWNSHIP",
+    "mils": 41.6305
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Williamston",
+    "mils": 57.0445
+  },
+  {
+    "county": "Ingham",
+    "localUnit": "Williamstown TOWNSHIP",
+    "mils": 45.1166
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Belding",
+    "mils": 42.9974
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Berlin TOWNSHIP",
+    "mils": 20.0583
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Boston TOWNSHIP",
+    "mils": 23.1243
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Boston TOWNSHIP - Saranac",
+    "mils": 43.9701
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Campbell TOWNSHIP",
+    "mils": 24.4525
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Campbell TOWNSHIP - Clarksville",
+    "mils": 32.8857
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Danby TOWNSHIP",
+    "mils": 29.1792
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Easton TOWNSHIP",
+    "mils": 27.1271
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Ionia",
+    "mils": 39.0614
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Ionia TOWNSHIP",
+    "mils": 30.8399
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Ionia TOWNSHIP - Lyons",
+    "mils": 42.2553
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Keene TOWNSHIP",
+    "mils": 27.3865
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Lyons TOWNSHIP",
+    "mils": 31.3254
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Lyons TOWNSHIP - Lyons",
+    "mils": 42.7407
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Lyons TOWNSHIP - Muir",
+    "mils": 45.4814
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Lyons TOWNSHIP - Pewamo",
+    "mils": 38.0544
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "North Plains TOWNSHIP",
+    "mils": 24.8881
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "North Plains TOWNSHIP - Hubbardston",
+    "mils": 34.9881
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Odessa TOWNSHIP",
+    "mils": 25.6596
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Odessa TOWNSHIP - Lake Odessa",
+    "mils": 40.3112
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Orange TOWNSHIP",
+    "mils": 21.0781
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Orleans TOWNSHIP",
+    "mils": 27.0736
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Otisco TOWNSHIP",
+    "mils": 30.5768
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Portland",
+    "mils": 40.2321
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Portland TOWNSHIP",
+    "mils": 31.3473
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Ronald TOWNSHIP",
+    "mils": 22.2874
+  },
+  {
+    "county": "Ionia",
+    "localUnit": "Sebewa TOWNSHIP",
+    "mils": 26.2832
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Alabaster TOWNSHIP",
+    "mils": 25.5679
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Au Sable TOWNSHIP",
+    "mils": 30.4368
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Baldwin TOWNSHIP",
+    "mils": 24.3992
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Burleigh TOWNSHIP",
+    "mils": 25.2223
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "East Tawas",
+    "mils": 37.6407
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 27.3747
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Oscoda TOWNSHIP",
+    "mils": 27.7161
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Plainfield TOWNSHIP",
+    "mils": 20.7312
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Reno TOWNSHIP",
+    "mils": 20.3291
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 21.5067
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Tawas City",
+    "mils": 38.3936
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Tawas TOWNSHIP",
+    "mils": 22.7571
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Whittemore",
+    "mils": 31.6085
+  },
+  {
+    "county": "Iosco",
+    "localUnit": "Wilber TOWNSHIP",
+    "mils": 24.4932
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Bates TOWNSHIP",
+    "mils": 30.6886
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Caspian",
+    "mils": 42.7981
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Crystal Falls",
+    "mils": 44.8739
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Crystal Falls TOWNSHIP",
+    "mils": 28.4551
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Gaastra",
+    "mils": 44.9441
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Hematite TOWNSHIP",
+    "mils": 28.4393
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Iron River",
+    "mils": 43.6384
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Iron River TOWNSHIP",
+    "mils": 27.9202
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Mansfield TOWNSHIP",
+    "mils": 26.5988
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Mastodon TOWNSHIP",
+    "mils": 26.6486
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Mastodon TOWNSHIP - Alpha",
+    "mils": 46.485
+  },
+  {
+    "county": "Iron",
+    "localUnit": "Stambaugh TOWNSHIP",
+    "mils": 27.6702
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Broomfield TOWNSHIP",
+    "mils": 25.6662
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Broomfield TOWNSHIP - Lake Isabella",
+    "mils": 29.4276
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Chippewa TOWNSHIP",
+    "mils": 30.1335
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Clare",
+    "mils": 46.4611
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Coe TOWNSHIP",
+    "mils": 31.3464
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Coe TOWNSHIP - Shepherd",
+    "mils": 42.8464
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Coldwater TOWNSHIP",
+    "mils": 26.8737
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Deerfield TOWNSHIP",
+    "mils": 31.2402
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Denver TOWNSHIP",
+    "mils": 22.7865
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Fremont TOWNSHIP",
+    "mils": 35.1505
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Gilmore TOWNSHIP",
+    "mils": 29.9086
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Isabella TOWNSHIP",
+    "mils": 29.286
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Isabella TOWNSHIP - Rosebush",
+    "mils": 33.1335
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 29.5525
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Mount Pleasant",
+    "mils": 45.6748
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Nottawa TOWNSHIP",
+    "mils": 29.2774
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Rolland TOWNSHIP",
+    "mils": 33.013
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 27.3945
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Sherman TOWNSHIP - Lake Isabella",
+    "mils": 31.1559
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Union TOWNSHIP",
+    "mils": 33.6189
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Vernon TOWNSHIP",
+    "mils": 32.4044
+  },
+  {
+    "county": "Isabella",
+    "localUnit": "Wise TOWNSHIP",
+    "mils": 28.2823
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Blackman TOWNSHIP",
+    "mils": 37.7183
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Columbia TOWNSHIP",
+    "mils": 29.5862
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Columbia TOWNSHIP - Brooklyn",
+    "mils": 41.6116
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Columbia TOWNSHIP - Cement City",
+    "mils": 39.2702
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Concord TOWNSHIP",
+    "mils": 33.0821
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Concord TOWNSHIP - Concord",
+    "mils": 47.4642
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Grass Lake TOWNSHIP",
+    "mils": 31.3231
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Grass Lake TOWNSHIP - Grass Lake",
+    "mils": 45.8153
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Hanover TOWNSHIP",
+    "mils": 33.5405
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Hanover TOWNSHIP - Hanover",
+    "mils": 37.1532
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Henrietta TOWNSHIP",
+    "mils": 33.7825
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Jackson",
+    "mils": 51.0084
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Leoni TOWNSHIP",
+    "mils": 34.1114
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Liberty TOWNSHIP",
+    "mils": 26.0552
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Napoleon TOWNSHIP",
+    "mils": 36.8341
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Norvell TOWNSHIP",
+    "mils": 29.6184
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Parma TOWNSHIP",
+    "mils": 33.943
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Parma TOWNSHIP - Parma",
+    "mils": 44.9678
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Pulaski TOWNSHIP",
+    "mils": 33.9269
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Rives TOWNSHIP",
+    "mils": 27.5758
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Sandstone TOWNSHIP",
+    "mils": 31.3459
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Sandstone TOWNSHIP - Parma",
+    "mils": 44.5928
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Spring Arbor TOWNSHIP",
+    "mils": 37.4627
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Springport TOWNSHIP",
+    "mils": 35.8408
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Springport TOWNSHIP - Springport",
+    "mils": 47.1142
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Summit TOWNSHIP",
+    "mils": 35.9293
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Tompkins TOWNSHIP",
+    "mils": 27.7184
+  },
+  {
+    "county": "Jackson",
+    "localUnit": "Waterloo TOWNSHIP",
+    "mils": 32.4302
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Alamo TOWNSHIP",
+    "mils": 31.2052
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Brady TOWNSHIP",
+    "mils": 30.8525
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Brady TOWNSHIP - Vicksburg",
+    "mils": 47.6509
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Charleston TOWNSHIP",
+    "mils": 35.4854
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Charleston TOWNSHIP - Augusta",
+    "mils": 49.7264
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Climax TOWNSHIP",
+    "mils": 35.769
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Climax TOWNSHIP - Climax",
+    "mils": 48.6336
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Comstock TOWNSHIP",
+    "mils": 44.7209
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Cooper TOWNSHIP",
+    "mils": 33.6185
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Galesburg",
+    "mils": 45.2148
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Kalamazoo",
+    "mils": 49.6372
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Kalamazoo TOWNSHIP",
+    "mils": 51.8437
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Oshtemo TOWNSHIP",
+    "mils": 39.2957
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Oshtemo TOWNSHIP - (CENT CO TRANS)",
+    "mils": 40.1979
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Parchment",
+    "mils": 52.5489
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Pavilion TOWNSHIP",
+    "mils": 33.9842
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Portage",
+    "mils": 44.5295
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Prairie Ronde TOWNSHIP",
+    "mils": 31.1281
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Richland TOWNSHIP",
+    "mils": 33.0501
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Richland TOWNSHIP - Richland",
+    "mils": 43.2359
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Ross TOWNSHIP",
+    "mils": 32.8517
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Ross TOWNSHIP - Augusta",
+    "mils": 48.0017
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Schoolcraft TOWNSHIP",
+    "mils": 33.0532
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Schoolcraft TOWNSHIP - Schoolcraft",
+    "mils": 47.9947
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Schoolcraft TOWNSHIP - Vicksburg",
+    "mils": 47.7299
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Texas TOWNSHIP",
+    "mils": 38.3456
+  },
+  {
+    "county": "Kalamazoo",
+    "localUnit": "Wakeshma TOWNSHIP",
+    "mils": 32.4205
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Bear Lake TOWNSHIP",
+    "mils": 27.284
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Blue Lake TOWNSHIP",
+    "mils": 28.6021
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Boardman TOWNSHIP",
+    "mils": 25.5465
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Clearwater TOWNSHIP",
+    "mils": 26.091
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Coldsprings TOWNSHIP",
+    "mils": 28.7228
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Excelsior TOWNSHIP",
+    "mils": 22.4679
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Garfield TOWNSHIP",
+    "mils": 23.542
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Kalkaska TOWNSHIP",
+    "mils": 24.3865
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Kalkaska TOWNSHIP - Kalkaska",
+    "mils": 38.3511
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Oliver TOWNSHIP",
+    "mils": 25.2306
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Orange TOWNSHIP",
+    "mils": 22.4001
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Rapid River TOWNSHIP",
+    "mils": 29.6791
+  },
+  {
+    "county": "Kalkaska",
+    "localUnit": "Springfield TOWNSHIP",
+    "mils": 26.4398
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Ada TOWNSHIP",
+    "mils": 31.6608
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Algoma TOWNSHIP",
+    "mils": 29.8997
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Alpine TOWNSHIP",
+    "mils": 36.1624
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Bowne TOWNSHIP",
+    "mils": 29.8735
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Byron TOWNSHIP",
+    "mils": 30.4359
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Caledonia TOWNSHIP",
+    "mils": 30.1312
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Caledonia TOWNSHIP - Caledonia",
+    "mils": 38.0752
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Cannon TOWNSHIP",
+    "mils": 30.0859
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Cascade TOWNSHIP",
+    "mils": 31.5553
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Cedar Springs",
+    "mils": 45.1808
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Courtland TOWNSHIP",
+    "mils": 28.997
+  },
+  {
+    "county": "Kent",
+    "localUnit": "East Grand Rapids",
+    "mils": 47.5576
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Gaines TOWNSHIP",
+    "mils": 30.5734
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Grand Rapids",
+    "mils": 36.8609
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Grand Rapids TOWNSHIP",
+    "mils": 33.5717
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Grandville",
+    "mils": 40.9976
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Grattan TOWNSHIP",
+    "mils": 28.3038
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Kentwood",
+    "mils": 41.3637
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Lowell",
+    "mils": 44.6029
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Lowell TOWNSHIP",
+    "mils": 28.9635
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Nelson TOWNSHIP",
+    "mils": 29.2206
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Nelson TOWNSHIP - Sand Lake",
+    "mils": 42.1514
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Oakfield TOWNSHIP",
+    "mils": 27.402
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Plainfield TOWNSHIP",
+    "mils": 35.3184
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Rockford",
+    "mils": 41.521
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Solon TOWNSHIP",
+    "mils": 27.6673
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Sparta TOWNSHIP",
+    "mils": 30.3285
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Sparta TOWNSHIP - Sparta",
+    "mils": 41.3682
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Spencer TOWNSHIP",
+    "mils": 29.8208
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Tyrone TOWNSHIP",
+    "mils": 23.0309
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Tyrone TOWNSHIP - Casnovia",
+    "mils": 44.785
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Tyrone TOWNSHIP - Kent City",
+    "mils": 40.745
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Vergennes TOWNSHIP",
+    "mils": 29.6823
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Walker",
+    "mils": 34.2176
+  },
+  {
+    "county": "Kent",
+    "localUnit": "Wyoming",
+    "mils": 43.1878
+  },
+  {
+    "county": "Keweenaw",
+    "localUnit": "Allouez TOWNSHIP",
+    "mils": 26.9159
+  },
+  {
+    "county": "Keweenaw",
+    "localUnit": "Allouez TOWNSHIP - Ahmeek",
+    "mils": 37.6109
+  },
+  {
+    "county": "Keweenaw",
+    "localUnit": "Eagle Harbor TOWNSHIP",
+    "mils": 29.0751
+  },
+  {
+    "county": "Keweenaw",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 26.8895
+  },
+  {
+    "county": "Keweenaw",
+    "localUnit": "Houghton TOWNSHIP",
+    "mils": 28.9448
+  },
+  {
+    "county": "Keweenaw",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 31.5559
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Chase TOWNSHIP",
+    "mils": 27.661
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Cherry Valley TOWNSHIP",
+    "mils": 25.0498
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Dover TOWNSHIP",
+    "mils": 33.0128
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Eden TOWNSHIP",
+    "mils": 27.426
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Elk TOWNSHIP",
+    "mils": 26.6145
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Ellsworth TOWNSHIP",
+    "mils": 33.2534
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Ellsworth TOWNSHIP - Luther",
+    "mils": 43.5275
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 24.8897
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Newkirk TOWNSHIP",
+    "mils": 27.1634
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Newkirk TOWNSHIP - Luther",
+    "mils": 43.0408
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Peacock TOWNSHIP",
+    "mils": 24.4147
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Pinora TOWNSHIP",
+    "mils": 28.7061
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Pleasant Plains TOWNSHIP",
+    "mils": 28.3994
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Pleasant Plains TOWNSHIP - Baldwin",
+    "mils": 42.2399
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Sauble TOWNSHIP",
+    "mils": 28.1022
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Sweetwater TOWNSHIP",
+    "mils": 24.2996
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Webber TOWNSHIP",
+    "mils": 28.1718
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Webber TOWNSHIP - Baldwin",
+    "mils": 42.4997
+  },
+  {
+    "county": "Lake",
+    "localUnit": "Yates TOWNSHIP",
+    "mils": 30.5805
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Almont TOWNSHIP",
+    "mils": 24.0095
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Almont TOWNSHIP - Almont",
+    "mils": 36.8903
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Arcadia TOWNSHIP",
+    "mils": 23.4718
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Attica TOWNSHIP",
+    "mils": 25.1492
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Brown City",
+    "mils": 40.0239
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Burlington TOWNSHIP",
+    "mils": 23.4709
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Burlington TOWNSHIP - Clifford",
+    "mils": 38.4151
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Burnside TOWNSHIP",
+    "mils": 23.6728
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Deerfield TOWNSHIP",
+    "mils": 23.9439
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Dryden TOWNSHIP",
+    "mils": 24.3172
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Dryden TOWNSHIP - Dryden",
+    "mils": 37.4024
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Elba TOWNSHIP",
+    "mils": 29.1853
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Goodland TOWNSHIP",
+    "mils": 24.5699
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Hadley TOWNSHIP",
+    "mils": 32.7167
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Imlay City",
+    "mils": 44.8229
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Imlay TOWNSHIP",
+    "mils": 21.7733
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Lapeer",
+    "mils": 29.4186
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Lapeer TOWNSHIP",
+    "mils": 21.0054
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Marathon TOWNSHIP",
+    "mils": 23.7746
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Marathon TOWNSHIP - Columbiaville",
+    "mils": 36.3816
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Marathon TOWNSHIP - Otter Lake",
+    "mils": 35.3641
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Mayfield TOWNSHIP",
+    "mils": 21.0097
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Metamora TOWNSHIP",
+    "mils": 24.981
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Metamora TOWNSHIP - Metamora",
+    "mils": 33.4551
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "North Branch TOWNSHIP",
+    "mils": 20.7843
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "North Branch TOWNSHIP - North Branch",
+    "mils": 39.87
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Oregon TOWNSHIP",
+    "mils": 28.1297
+  },
+  {
+    "county": "Lapeer",
+    "localUnit": "Rich TOWNSHIP",
+    "mils": 25.7715
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Bingham TOWNSHIP",
+    "mils": 19.7509
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Centerville TOWNSHIP",
+    "mils": 16.6202
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Cleveland TOWNSHIP",
+    "mils": 17.3891
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Elmwood TOWNSHIP",
+    "mils": 19.0571
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Empire TOWNSHIP",
+    "mils": 18.9791
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Empire TOWNSHIP - Empire",
+    "mils": 25.6788
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Glen Arbor TOWNSHIP",
+    "mils": 19.6942
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Kasson TOWNSHIP",
+    "mils": 17.0943
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Leelanau TOWNSHIP",
+    "mils": 21.7601
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Leelanau TOWNSHIP - Northport",
+    "mils": 27.1095
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Leland TOWNSHIP",
+    "mils": 20.6339
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Solon TOWNSHIP",
+    "mils": 16.8939
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Suttons Bay TOWNSHIP",
+    "mils": 21.0835
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Suttons Bay TOWNSHIP - Suttons Bay",
+    "mils": 28.9353
+  },
+  {
+    "county": "Leelanau",
+    "localUnit": "Traverse City",
+    "mils": 33.2737
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Adrian",
+    "mils": 42.1408
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Adrian TOWNSHIP",
+    "mils": 27.7105
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Blissfield TOWNSHIP",
+    "mils": 30.8683
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Blissfield TOWNSHIP - Blissfield",
+    "mils": 46.3216
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Cambridge TOWNSHIP",
+    "mils": 27.4124
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Cambridge TOWNSHIP - Onsted",
+    "mils": 37.6188
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Clinton TOWNSHIP",
+    "mils": 30.3681
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Clinton TOWNSHIP - Clinton",
+    "mils": 41.2981
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Deerfield TOWNSHIP",
+    "mils": 31.3043
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Deerfield TOWNSHIP - Deerfield",
+    "mils": 40.7664
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Dover TOWNSHIP",
+    "mils": 28.9386
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Dover TOWNSHIP - Clayton",
+    "mils": 37.0166
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Fairfield TOWNSHIP",
+    "mils": 32.9666
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Franklin TOWNSHIP",
+    "mils": 28.5813
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Hudson",
+    "mils": 36.9389
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Hudson TOWNSHIP",
+    "mils": 28.8697
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Hudson TOWNSHIP - Clayton",
+    "mils": 38.7135
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Macon TOWNSHIP",
+    "mils": 27.8374
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Madison TOWNSHIP",
+    "mils": 30.7683
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Medina TOWNSHIP",
+    "mils": 28.8515
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Morenci",
+    "mils": 41.9823
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Ogden TOWNSHIP",
+    "mils": 29.7895
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Palmyra TOWNSHIP",
+    "mils": 28.5114
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Palmyra TOWNSHIP - Blissfield",
+    "mils": 44.4529
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Raisin TOWNSHIP",
+    "mils": 29.0873
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Ridgeway TOWNSHIP",
+    "mils": 31.0456
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Ridgeway TOWNSHIP - Britton",
+    "mils": 40.1226
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Riga TOWNSHIP",
+    "mils": 31.7074
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Riga TOWNSHIP - Blissfield",
+    "mils": 47.1607
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Rollin TOWNSHIP",
+    "mils": 24.406
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Rollin TOWNSHIP - Addison",
+    "mils": 32.0533
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Rome TOWNSHIP",
+    "mils": 28.0702
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Seneca TOWNSHIP",
+    "mils": 32.0115
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Tecumseh",
+    "mils": 39.1691
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Tecumseh TOWNSHIP",
+    "mils": 27.0706
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Woodstock TOWNSHIP",
+    "mils": 24.6234
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Woodstock TOWNSHIP - Addison",
+    "mils": 32.2707
+  },
+  {
+    "county": "Lenawee",
+    "localUnit": "Woodstock TOWNSHIP - Cement City",
+    "mils": 36.6642
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Brighton",
+    "mils": 40.4145
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Brighton TOWNSHIP",
+    "mils": 23.4028
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Cohoctah TOWNSHIP",
+    "mils": 22.0921
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Conway TOWNSHIP",
+    "mils": 22.9596
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Deerfield TOWNSHIP",
+    "mils": 19.9714
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Fenton",
+    "mils": 22.0778
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Genoa TOWNSHIP",
+    "mils": 23.3135
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Green Oak TOWNSHIP",
+    "mils": 28.9374
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Hamburg TOWNSHIP",
+    "mils": 26.218
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Handy TOWNSHIP",
+    "mils": 27.8738
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Handy TOWNSHIP - Fowlerville",
+    "mils": 41.2712
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Hartland TOWNSHIP",
+    "mils": 28.8045
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Howell",
+    "mils": 38.3235
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Howell TOWNSHIP",
+    "mils": 27.8232
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Iosco TOWNSHIP",
+    "mils": 28.0982
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Marion TOWNSHIP",
+    "mils": 22.9195
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Oceola TOWNSHIP",
+    "mils": 28.1809
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Putnam TOWNSHIP",
+    "mils": 23.8751
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Putnam TOWNSHIP - Pinckney",
+    "mils": 38.1211
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Tyrone TOWNSHIP",
+    "mils": 22.9299
+  },
+  {
+    "county": "Livingston",
+    "localUnit": "Unadilla TOWNSHIP",
+    "mils": 29.3835
+  },
+  {
+    "county": "Luce",
+    "localUnit": "Columbus TOWNSHIP",
+    "mils": 26.0511
+  },
+  {
+    "county": "Luce",
+    "localUnit": "Lakefield TOWNSHIP",
+    "mils": 26.0994
+  },
+  {
+    "county": "Luce",
+    "localUnit": "McMillan TOWNSHIP",
+    "mils": 26.1767
+  },
+  {
+    "county": "Luce",
+    "localUnit": "McMillan TOWNSHIP - Newberry",
+    "mils": 44.6427
+  },
+  {
+    "county": "Luce",
+    "localUnit": "Pentland TOWNSHIP",
+    "mils": 26.2019
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Bois Blanc TOWNSHIP",
+    "mils": 31.1399
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Brevort TOWNSHIP",
+    "mils": 28.6491
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Clark TOWNSHIP",
+    "mils": 21.6723
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Garfield TOWNSHIP",
+    "mils": 24.1144
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Hendricks TOWNSHIP",
+    "mils": 24.4886
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Hudson TOWNSHIP",
+    "mils": 23.0383
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Mackinac Island",
+    "mils": 25.6637
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Marquette TOWNSHIP",
+    "mils": 22.2705
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Moran TOWNSHIP",
+    "mils": 22.1339
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Newton TOWNSHIP",
+    "mils": 21.3407
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Portage TOWNSHIP",
+    "mils": 23.5947
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Saint Ignace",
+    "mils": 40.8763
+  },
+  {
+    "county": "Mackinac",
+    "localUnit": "Saint Ignace TOWNSHIP",
+    "mils": 25.9324
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Armada TOWNSHIP",
+    "mils": 33.0831
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Armada TOWNSHIP - Armada",
+    "mils": 46.7034
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Bruce TOWNSHIP",
+    "mils": 27.397
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Bruce TOWNSHIP - Romeo",
+    "mils": 46.5647
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Center Line",
+    "mils": 64.6178
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Chesterfield TOWNSHIP",
+    "mils": 37.267
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Clinton TOWNSHIP",
+    "mils": 42.1271
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Eastpointe",
+    "mils": 61.6904
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Fraser",
+    "mils": 48.7177
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Grosse Pointe Shores Village",
+    "mils": 45.2887
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Harrison TOWNSHIP",
+    "mils": 34.4609
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Lenox TOWNSHIP",
+    "mils": 34.814
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Lenox TOWNSHIP - New Haven",
+    "mils": 42.3991
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Macomb TOWNSHIP",
+    "mils": 32.5968
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Memphis",
+    "mils": 40.6812
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Mount Clemens",
+    "mils": 49.8914
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "New Baltimore",
+    "mils": 40.9885
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Ray TOWNSHIP",
+    "mils": 30.6792
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Richmond",
+    "mils": 40.5708
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Richmond TOWNSHIP",
+    "mils": 29.9064
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Roseville",
+    "mils": 54.9457
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Saint Clair Shores",
+    "mils": 48.986
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Shelby TOWNSHIP",
+    "mils": 28.6256
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Sterling Heights",
+    "mils": 38.428
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Utica",
+    "mils": 41.1237
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Warren",
+    "mils": 63.4494
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Washington TOWNSHIP",
+    "mils": 29.2657
+  },
+  {
+    "county": "Macomb",
+    "localUnit": "Washington TOWNSHIP - Romeo",
+    "mils": 48.0611
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Arcadia TOWNSHIP",
+    "mils": 30.839
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Bear lake TOWNSHIP",
+    "mils": 28.1875
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Bear lake TOWNSHIP - Bear Lake",
+    "mils": 37.9403
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Brown TOWNSHIP",
+    "mils": 30.012
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Cleon TOWNSHIP",
+    "mils": 26.6232
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Cleon TOWNSHIP - Copemish",
+    "mils": 39.75
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Dickson TOWNSHIP",
+    "mils": 30.5425
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Filer TOWNSHIP",
+    "mils": 29.1285
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Manistee",
+    "mils": 44.3877
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Manistee TOWNSHIP",
+    "mils": 27.6096
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Manistee TOWNSHIP - East Lake",
+    "mils": 35.1846
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Maple Grove TOWNSHIP",
+    "mils": 32.467
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Maple Grove TOWNSHIP - Kaleva",
+    "mils": 42.567
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Marilla TOWNSHIP",
+    "mils": 24.5479
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Norman TOWNSHIP",
+    "mils": 30.0179
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Onekama TOWNSHIP",
+    "mils": 30.0392
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Onekama TOWNSHIP - Onekama",
+    "mils": 37.1092
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Pleasanton TOWNSHIP",
+    "mils": 27.1972
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Springdale TOWNSHIP",
+    "mils": 24.1008
+  },
+  {
+    "county": "Manistee",
+    "localUnit": "Stronach TOWNSHIP",
+    "mils": 28.9711
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Champion TOWNSHIP",
+    "mils": 30.5918
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Chocolay TOWNSHIP",
+    "mils": 25.1278
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Ely TOWNSHIP",
+    "mils": 25.4798
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Ewing TOWNSHIP",
+    "mils": 24.0954
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Forsyth TOWNSHIP",
+    "mils": 31.3029
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Humboldt TOWNSHIP",
+    "mils": 28.4882
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Ishpeming",
+    "mils": 46.4086
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Ishpeming TOWNSHIP",
+    "mils": 31.5881
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Marquette",
+    "mils": 38.9416
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Marquette TOWNSHIP",
+    "mils": 30.0165
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Michigamme TOWNSHIP",
+    "mils": 31.2715
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Negaunee",
+    "mils": 43.4006
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Negaunee TOWNSHIP",
+    "mils": 30.5202
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Powell TOWNSHIP",
+    "mils": 23.3318
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Republic TOWNSHIP",
+    "mils": 29.6513
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Richmond TOWNSHIP",
+    "mils": 30.8361
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Sands TOWNSHIP",
+    "mils": 26.305
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Skandia TOWNSHIP",
+    "mils": 24.3553
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Tilden TOWNSHIP",
+    "mils": 22.6144
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Turin TOWNSHIP",
+    "mils": 19.0647
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "Wells TOWNSHIP",
+    "mils": 25.0554
+  },
+  {
+    "county": "Marquette",
+    "localUnit": "West Branch TOWNSHIP",
+    "mils": 23.711
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Amber TOWNSHIP",
+    "mils": 28.2865
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Branch TOWNSHIP",
+    "mils": 27.2083
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Custer TOWNSHIP",
+    "mils": 26.4211
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Custer TOWNSHIP - Custer",
+    "mils": 28.0684
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Eden TOWNSHIP",
+    "mils": 26.233
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Freesoil TOWNSHIP",
+    "mils": 26.6947
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Freesoil TOWNSHIP - Freesoil",
+    "mils": 29.5608
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 26.7178
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Hamlin TOWNSHIP",
+    "mils": 25.8138
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Logan TOWNSHIP",
+    "mils": 25.559
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Ludington",
+    "mils": 41.3048
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Meade TOWNSHIP",
+    "mils": 27.0389
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Pere Marquette TOWNSHIP",
+    "mils": 27.7228
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Riverton TOWNSHIP",
+    "mils": 26.7706
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Scottville",
+    "mils": 45.2448
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Sheridan TOWNSHIP",
+    "mils": 25.1924
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 26.2924
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Sherman TOWNSHIP - Fountain",
+    "mils": 29.2295
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Summit TOWNSHIP",
+    "mils": 26.7645
+  },
+  {
+    "county": "Mason",
+    "localUnit": "Victory TOWNSHIP",
+    "mils": 25.3545
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Aetna TOWNSHIP",
+    "mils": 22.5654
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Aetna TOWNSHIP - Morley",
+    "mils": 33.4234
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Austin TOWNSHIP",
+    "mils": 23.2247
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Big Rapids",
+    "mils": 37.7615
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Big Rapids TOWNSHIP",
+    "mils": 27.611
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Chippewa TOWNSHIP",
+    "mils": 26.3226
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Colfax TOWNSHIP",
+    "mils": 24.5284
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Deerfield TOWNSHIP",
+    "mils": 22.315
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Deerfield TOWNSHIP - Morley",
+    "mils": 33.173
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Fork TOWNSHIP",
+    "mils": 27.07
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Fork TOWNSHIP - Barryton",
+    "mils": 36.7071
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 24.5523
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Green TOWNSHIP",
+    "mils": 24.7048
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Hinton TOWNSHIP",
+    "mils": 29.0983
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Martiny TOWNSHIP",
+    "mils": 24.5782
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Mecosta TOWNSHIP",
+    "mils": 23.6375
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Mecosta TOWNSHIP - Stanwood",
+    "mils": 32.4774
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Millbrook TOWNSHIP",
+    "mils": 24.2003
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Morton TOWNSHIP",
+    "mils": 26.1692
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Morton TOWNSHIP - Mecosta",
+    "mils": 32.2292
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Sheridan TOWNSHIP",
+    "mils": 24.4399
+  },
+  {
+    "county": "Mecosta",
+    "localUnit": "Wheatland TOWNSHIP",
+    "mils": 27.3716
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Cedarville TOWNSHIP",
+    "mils": 23.3416
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Daggett TOWNSHIP",
+    "mils": 26.4307
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Daggett TOWNSHIP - Daggett",
+    "mils": 28.9557
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Faithorn TOWNSHIP",
+    "mils": 26.3828
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Gourley TOWNSHIP",
+    "mils": 24.5345
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Harris TOWNSHIP",
+    "mils": 24.8901
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Holmes TOWNSHIP",
+    "mils": 24.6879
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Ingallston TOWNSHIP",
+    "mils": 23.622
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 24.525
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Mellen TOWNSHIP",
+    "mils": 24.4425
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Menominee",
+    "mils": 44.4883
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Menominee TOWNSHIP",
+    "mils": 22.2491
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Meyer TOWNSHIP",
+    "mils": 25.797
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Nadeau TOWNSHIP",
+    "mils": 23.5102
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Nadeau TOWNSHIP - Carney",
+    "mils": 0
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Spalding TOWNSHIP",
+    "mils": 26.2635
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Spalding TOWNSHIP - Powers",
+    "mils": 29.1335
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Stephenson",
+    "mils": 33.7789
+  },
+  {
+    "county": "Menominee",
+    "localUnit": "Stephenson TOWNSHIP",
+    "mils": 24.7625
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Coleman",
+    "mils": 43.2167
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Edenville TOWNSHIP",
+    "mils": 27.933
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Geneva TOWNSHIP",
+    "mils": 29.3629
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Greendale TOWNSHIP",
+    "mils": 30.395
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Homer TOWNSHIP",
+    "mils": 31.8828
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Hope TOWNSHIP",
+    "mils": 33.6515
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Ingersoll TOWNSHIP",
+    "mils": 30.1251
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Jasper TOWNSHIP",
+    "mils": 30.5833
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Jerome TOWNSHIP",
+    "mils": 27.7891
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Jerome TOWNSHIP - Sanford",
+    "mils": 33.9391
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Larkin TOWNSHIP",
+    "mils": 30.8124
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Lee TOWNSHIP",
+    "mils": 30.7626
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 32.093
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Midland",
+    "mils": 44.3904
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Midland TOWNSHIP",
+    "mils": 32.8124
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Mills TOWNSHIP",
+    "mils": 29.8667
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Mount Haley TOWNSHIP",
+    "mils": 29.1891
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Porter TOWNSHIP",
+    "mils": 31.4443
+  },
+  {
+    "county": "Midland",
+    "localUnit": "Warren TOWNSHIP",
+    "mils": 29.0749
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Aetna TOWNSHIP",
+    "mils": 23.4625
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Bloomfield TOWNSHIP",
+    "mils": 27.0544
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Butterfield TOWNSHIP",
+    "mils": 24.6718
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Caldwell TOWNSHIP",
+    "mils": 27.1915
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Clam Union TOWNSHIP",
+    "mils": 28.2274
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Enterprise TOWNSHIP",
+    "mils": 22.1938
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Forest TOWNSHIP",
+    "mils": 27.3321
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Holland TOWNSHIP",
+    "mils": 20.1938
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Lake City",
+    "mils": 36.4019
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 25.6841
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Mcbain",
+    "mils": 38.3438
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Norwich TOWNSHIP",
+    "mils": 28.1469
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Pioneer TOWNSHIP",
+    "mils": 26.0926
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Reeder TOWNSHIP",
+    "mils": 26.2971
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Richland TOWNSHIP",
+    "mils": 27.9782
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "Riverside TOWNSHIP",
+    "mils": 29.2318
+  },
+  {
+    "county": "Missaukee",
+    "localUnit": "West Branch TOWNSHIP",
+    "mils": 21.0501
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Ash TOWNSHIP",
+    "mils": 24.7798
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Ash TOWNSHIP - Carleton",
+    "mils": 33.9461
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Bedford TOWNSHIP",
+    "mils": 26.0038
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Berlin TOWNSHIP",
+    "mils": 25.8371
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Berlin TOWNSHIP - Estral Beach",
+    "mils": 36.4914
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Berlin TOWNSHIP - South Rockwood",
+    "mils": 38.708
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Dundee TOWNSHIP",
+    "mils": 30.6897
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Dundee TOWNSHIP - Dundee",
+    "mils": 40.7391
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Erie TOWNSHIP",
+    "mils": 27.5091
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Exeter TOWNSHIP",
+    "mils": 26.4759
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Exeter TOWNSHIP - Maybee",
+    "mils": 36.5362
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Frenchtown TOWNSHIP",
+    "mils": 30.9049
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Frenchtown TOWNSHIP - (RESORT)",
+    "mils": 32.6549
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Ida TOWNSHIP",
+    "mils": 25.1343
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Lasalle TOWNSHIP",
+    "mils": 24.821
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "London TOWNSHIP",
+    "mils": 28.291
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Luna Pier",
+    "mils": 33.451
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Milan",
+    "mils": 50.0923
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Milan TOWNSHIP",
+    "mils": 31.3478
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Monroe",
+    "mils": 42.4958
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Monroe TOWNSHIP",
+    "mils": 29.0965
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Petersburg",
+    "mils": 37.8852
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Raisinville TOWNSHIP",
+    "mils": 27.1721
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Summerfield TOWNSHIP",
+    "mils": 30.1442
+  },
+  {
+    "county": "Monroe",
+    "localUnit": "Whiteford TOWNSHIP",
+    "mils": 25.3624
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Belvidere TOWNSHIP",
+    "mils": 31.2374
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Bloomer TOWNSHIP",
+    "mils": 23.6589
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Bushnell TOWNSHIP",
+    "mils": 23.6208
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Bushnell TOWNSHIP - Sheridan",
+    "mils": 34.7489
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Carson City",
+    "mils": 39.8503
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Cato TOWNSHIP",
+    "mils": 28.3194
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Cato TOWNSHIP - Lakeview",
+    "mils": 42.5332
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Crystal TOWNSHIP",
+    "mils": 26.6986
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Day TOWNSHIP",
+    "mils": 27.953
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Day TOWNSHIP - Mcbride",
+    "mils": 38.6385
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Douglass TOWNSHIP",
+    "mils": 25.418
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Eureka TOWNSHIP",
+    "mils": 29.2322
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Evergreen TOWNSHIP",
+    "mils": 24.0889
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Evergreen TOWNSHIP - Sheridan",
+    "mils": 35.2171
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Fairplains TOWNSHIP",
+    "mils": 26.956
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Fairplains TOWNSHIP - Sheridan",
+    "mils": 35.3769
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Ferris TOWNSHIP",
+    "mils": 27.1102
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Greenville",
+    "mils": 37.4517
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Home TOWNSHIP",
+    "mils": 33.5358
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Home TOWNSHIP - Edmore",
+    "mils": 46.8584
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Maple Valley TOWNSHIP",
+    "mils": 30.3101
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Montcalm TOWNSHIP",
+    "mils": 26.4564
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Pierson TOWNSHIP",
+    "mils": 23.3123
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Pierson TOWNSHIP - Howard City",
+    "mils": 37.6337
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Pierson TOWNSHIP - Pierson",
+    "mils": 32.9759
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Pine TOWNSHIP",
+    "mils": 26.5482
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Reynolds TOWNSHIP",
+    "mils": 24.9604
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Reynolds TOWNSHIP - Howard City",
+    "mils": 38.2718
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Richland TOWNSHIP",
+    "mils": 27.1139
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Sidney TOWNSHIP",
+    "mils": 25.3791
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Sidney TOWNSHIP - Sheridan",
+    "mils": 35.2044
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Stanton",
+    "mils": 37.7185
+  },
+  {
+    "county": "Montcalm",
+    "localUnit": "Winfield TOWNSHIP",
+    "mils": 27.3274
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Albert TOWNSHIP",
+    "mils": 26.7322
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Avery TOWNSHIP",
+    "mils": 24.9169
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Briley TOWNSHIP",
+    "mils": 26.0163
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Hillman TOWNSHIP",
+    "mils": 21.4918
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Hillman TOWNSHIP - Hillman",
+    "mils": 32.0968
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Loud TOWNSHIP",
+    "mils": 24.8666
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Montmorency TOWNSHIP",
+    "mils": 24.2537
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Rust TOWNSHIP",
+    "mils": 22.3923
+  },
+  {
+    "county": "Montmorency",
+    "localUnit": "Vienna TOWNSHIP",
+    "mils": 24.8857
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Blue Lake TOWNSHIP",
+    "mils": 34.4211
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Casnovia TOWNSHIP",
+    "mils": 26.3335
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Casnovia TOWNSHIP - Casnovia",
+    "mils": 46.3756
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Cedar Creek TOWNSHIP",
+    "mils": 30.5883
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Dalton TOWNSHIP",
+    "mils": 33.7256
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Dalton TOWNSHIP - Lakewood Club",
+    "mils": 36.8785
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Egelston TOWNSHIP",
+    "mils": 35.7038
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Fruitland TOWNSHIP",
+    "mils": 33.1547
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Fruitport TOWNSHIP",
+    "mils": 32.3903
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Fruitport TOWNSHIP - Fruitport",
+    "mils": 39.4603
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Holton TOWNSHIP",
+    "mils": 35.746
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Laketon TOWNSHIP",
+    "mils": 32.4854
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Montague",
+    "mils": 49.4329
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Montague TOWNSHIP",
+    "mils": 34.4344
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Moorland TOWNSHIP",
+    "mils": 27.3184
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Muskegon",
+    "mils": 43.7484
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Muskegon Heights",
+    "mils": 44.1402
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Muskegon TOWNSHIP",
+    "mils": 40.0837
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "North Muskegon",
+    "mils": 43.3874
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Norton Shores",
+    "mils": 34.0359
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Ravenna TOWNSHIP",
+    "mils": 34.8459
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Ravenna TOWNSHIP - Ravenna",
+    "mils": 41.0594
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Roosevelt Park",
+    "mils": 46.4437
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Sullivan TOWNSHIP",
+    "mils": 34.529
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "White River TOWNSHIP",
+    "mils": 34.0059
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Whitehall",
+    "mils": 44.1134
+  },
+  {
+    "county": "Muskegon",
+    "localUnit": "Whitehall TOWNSHIP",
+    "mils": 33.7657
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Ashland TOWNSHIP",
+    "mils": 36.7207
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Barton TOWNSHIP",
+    "mils": 25.4544
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Beaver TOWNSHIP",
+    "mils": 30.0489
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Big Prairie TOWNSHIP",
+    "mils": 25.3166
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Bridgeton TOWNSHIP",
+    "mils": 34.3578
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Brooks TOWNSHIP",
+    "mils": 34.1388
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Croton TOWNSHIP",
+    "mils": 29.5378
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Dayton TOWNSHIP",
+    "mils": 33.7511
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Denver TOWNSHIP",
+    "mils": 32.5719
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Denver TOWNSHIP - Hesperia",
+    "mils": 43.9993
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Ensley TOWNSHIP",
+    "mils": 28.2416
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Everett TOWNSHIP",
+    "mils": 30.2349
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Fremont",
+    "mils": 47.1482
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Garfield TOWNSHIP",
+    "mils": 35.3787
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Goodwell TOWNSHIP",
+    "mils": 27.4818
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Grant",
+    "mils": 40.2741
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 27.2187
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Home TOWNSHIP",
+    "mils": 24.9123
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Lilley TOWNSHIP",
+    "mils": 23.5336
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 35.7217
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Merrill TOWNSHIP",
+    "mils": 22.618
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Monroe TOWNSHIP",
+    "mils": 23.1668
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Newaygo",
+    "mils": 44.5536
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Norwich TOWNSHIP",
+    "mils": 25.254
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Sheridan TOWNSHIP",
+    "mils": 33.0459
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 33.3141
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Troy TOWNSHIP",
+    "mils": 27.3837
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "White Cloud",
+    "mils": 49.53
+  },
+  {
+    "county": "Newaygo",
+    "localUnit": "Wilcox TOWNSHIP",
+    "mils": 32.1222
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Addison TOWNSHIP",
+    "mils": 27.3951
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Addison TOWNSHIP - Leonard",
+    "mils": 41.1547
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Auburn Hills",
+    "mils": 38.2307
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Berkley",
+    "mils": 40.9675
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Birmingham",
+    "mils": 38.5839
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Bloomfield Hills",
+    "mils": 36.2778
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Bloomfield TOWNSHIP",
+    "mils": 37.0026
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Brandon TOWNSHIP",
+    "mils": 40.1531
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Brandon TOWNSHIP - Ortonville",
+    "mils": 48.1531
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Clarkston",
+    "mils": 35.8232
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Clawson",
+    "mils": 47.4402
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Commerce TOWNSHIP",
+    "mils": 33.0238
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Commerce TOWNSHIP - Wolverine Lake",
+    "mils": 36.9444
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Farmington",
+    "mils": 45.216
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Farmington Hills",
+    "mils": 39.9375
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Fenton",
+    "mils": 38.8988
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Ferndale",
+    "mils": 50.3161
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Groveland TOWNSHIP",
+    "mils": 33.2977
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Hazel Park",
+    "mils": 66.4835
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Highland TOWNSHIP",
+    "mils": 32.8548
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Holly TOWNSHIP",
+    "mils": 32.2804
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Holly TOWNSHIP - Holly",
+    "mils": 39.5253
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Huntington Woods",
+    "mils": 48.9028
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Independence TOWNSHIP",
+    "mils": 32.4231
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Keego Harbor",
+    "mils": 40.9479
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Lake Angelus",
+    "mils": 30.6067
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Lathrup Village",
+    "mils": 55.9265
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Lyon TOWNSHIP",
+    "mils": 31.6956
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Madison Heights",
+    "mils": 58.5577
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Milford TOWNSHIP",
+    "mils": 34.3551
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Milford TOWNSHIP - Milford",
+    "mils": 41.8293
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Northville",
+    "mils": 40.7693
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Novi",
+    "mils": 34.5968
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Novi TOWNSHIP",
+    "mils": 29.9601
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Oak Park",
+    "mils": 58.8523
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Oakland TOWNSHIP",
+    "mils": 31.0544
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Orchard Lake",
+    "mils": 33.3189
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Orion TOWNSHIP",
+    "mils": 33.4005
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Orion TOWNSHIP - Lake Orion",
+    "mils": 44.9676
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Oxford TOWNSHIP",
+    "mils": 38.4022
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Oxford TOWNSHIP - Oxford",
+    "mils": 44.2687
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Pleasant Ridge",
+    "mils": 47.0131
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Pontiac",
+    "mils": 38.8605
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Rochester",
+    "mils": 32.8328
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Rochester Hills",
+    "mils": 35.6293
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Rose TOWNSHIP",
+    "mils": 28.5875
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Rose TOWNSHIP - Holly",
+    "mils": 41.2728
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Royal Oak",
+    "mils": 42.5806
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Royal Oak TOWNSHIP",
+    "mils": 47.9327
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "South Lyon",
+    "mils": 42.6297
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Southfield",
+    "mils": 52.5556
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Southfield TOWNSHIP",
+    "mils": 25.9178
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Southfield TOWNSHIP - Beverly Hills",
+    "mils": 39.553
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Southfield TOWNSHIP - Bingham Farms",
+    "mils": 35.9178
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Southfield TOWNSHIP - Franklin",
+    "mils": 35.2146
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Springfield TOWNSHIP",
+    "mils": 36.9341
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Sylvan Lake",
+    "mils": 36.9223
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Troy",
+    "mils": 34.8938
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Walled Lake",
+    "mils": 41.5103
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Waterford TOWNSHIP",
+    "mils": 36.6883
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "West Bloomfield TOWNSHIP",
+    "mils": 37.409
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "White Lake TOWNSHIP",
+    "mils": 33.8501
+  },
+  {
+    "county": "Oakland",
+    "localUnit": "Wixom",
+    "mils": 39.0018
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Benona TOWNSHIP",
+    "mils": 27.2275
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Claybanks TOWNSHIP",
+    "mils": 34.0587
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Colfax TOWNSHIP",
+    "mils": 29.2064
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Crystal TOWNSHIP",
+    "mils": 33.6185
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Elbridge TOWNSHIP",
+    "mils": 30.7871
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Ferry TOWNSHIP",
+    "mils": 28.9391
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Golden TOWNSHIP",
+    "mils": 28.8628
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 34.6236
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Grant TOWNSHIP - New Era",
+    "mils": 33.1348
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Grant TOWNSHIP - Rothbury",
+    "mils": 39.7473
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Greenwood TOWNSHIP",
+    "mils": 36.1015
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Hart",
+    "mils": 41.8385
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Hart TOWNSHIP",
+    "mils": 30.5312
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Leavitt TOWNSHIP",
+    "mils": 29.0082
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Leavitt TOWNSHIP - Walkerville",
+    "mils": 42.6389
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Newfield TOWNSHIP",
+    "mils": 32.2845
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Newfield TOWNSHIP - Hesperia",
+    "mils": 45.6903
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Otto TOWNSHIP",
+    "mils": 30.7497
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Pentwater TOWNSHIP",
+    "mils": 24.8273
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Pentwater TOWNSHIP - Pentwater",
+    "mils": 36.8537
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Shelby TOWNSHIP",
+    "mils": 31.4542
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Shelby TOWNSHIP - New Era",
+    "mils": 34.5093
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Shelby TOWNSHIP - Shelby",
+    "mils": 44.4195
+  },
+  {
+    "county": "Oceana",
+    "localUnit": "Weare TOWNSHIP",
+    "mils": 31.5271
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Churchill TOWNSHIP",
+    "mils": 25.4977
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Cumming TOWNSHIP",
+    "mils": 25.7847
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Edwards TOWNSHIP",
+    "mils": 25.7518
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Foster TOWNSHIP",
+    "mils": 25.8365
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Goodar TOWNSHIP",
+    "mils": 25.7868
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Hill TOWNSHIP",
+    "mils": 22.5302
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Horton TOWNSHIP",
+    "mils": 23.8172
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Klacking TOWNSHIP",
+    "mils": 29.4383
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Logan TOWNSHIP",
+    "mils": 22.3354
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Mills TOWNSHIP",
+    "mils": 26.3801
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Ogemaw TOWNSHIP",
+    "mils": 25.8651
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Richland TOWNSHIP",
+    "mils": 24.4965
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Richland TOWNSHIP - Prescott",
+    "mils": 32.8947
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Rose City",
+    "mils": 42.7185
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "Rose TOWNSHIP",
+    "mils": 26.9591
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "West Branch",
+    "mils": 40.6807
+  },
+  {
+    "county": "Ogemaw",
+    "localUnit": "West Branch TOWNSHIP",
+    "mils": 23.9617
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Bergland TOWNSHIP",
+    "mils": 35.0433
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Bohemia TOWNSHIP",
+    "mils": 41.1824
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Carp Lake TOWNSHIP",
+    "mils": 29.6866
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Greenland TOWNSHIP",
+    "mils": 31.2017
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Haight TOWNSHIP",
+    "mils": 31.5207
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Interior TOWNSHIP",
+    "mils": 33.6115
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Matchwood TOWNSHIP",
+    "mils": 33.0384
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "McMillan TOWNSHIP",
+    "mils": 36.2541
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Ontonagon TOWNSHIP",
+    "mils": 31.4106
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Ontonagon TOWNSHIP - Ontonagon",
+    "mils": 46.5606
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Rockland TOWNSHIP",
+    "mils": 32.2239
+  },
+  {
+    "county": "Ontonagon",
+    "localUnit": "Stannard TOWNSHIP",
+    "mils": 34.0527
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Burdell TOWNSHIP",
+    "mils": 33.0035
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Burdell TOWNSHIP - Tustin",
+    "mils": 43.2601
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Cedar TOWNSHIP",
+    "mils": 28.1862
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Evart",
+    "mils": 42.7706
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Evart TOWNSHIP",
+    "mils": 27.9762
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Hartwick TOWNSHIP",
+    "mils": 24.9948
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Hersey TOWNSHIP",
+    "mils": 28.1105
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Hersey TOWNSHIP - Hersey",
+    "mils": 39.6797
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Highland TOWNSHIP",
+    "mils": 30.5498
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Leroy TOWNSHIP",
+    "mils": 31.8985
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Leroy TOWNSHIP - Leroy",
+    "mils": 40.9885
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Lincoln TOWNSHIP",
+    "mils": 31.2034
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Marion TOWNSHIP",
+    "mils": 30.6157
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Marion TOWNSHIP - Marion",
+    "mils": 47.9784
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Middle Branch TOWNSHIP",
+    "mils": 26.1745
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Orient TOWNSHIP",
+    "mils": 30.8073
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Osceola TOWNSHIP",
+    "mils": 28.9225
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Reed City",
+    "mils": 41.9399
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Richmond TOWNSHIP",
+    "mils": 30.3516
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Rose Lake TOWNSHIP",
+    "mils": 31.1828
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 34.5059
+  },
+  {
+    "county": "Osceola",
+    "localUnit": "Sylvan TOWNSHIP",
+    "mils": 27.0823
+  },
+  {
+    "county": "Oscoda",
+    "localUnit": "Big Creek TOWNSHIP",
+    "mils": 23.8161
+  },
+  {
+    "county": "Oscoda",
+    "localUnit": "Clinton TOWNSHIP",
+    "mils": 22.7732
+  },
+  {
+    "county": "Oscoda",
+    "localUnit": "Comins TOWNSHIP",
+    "mils": 23.7273
+  },
+  {
+    "county": "Oscoda",
+    "localUnit": "Elmer TOWNSHIP",
+    "mils": 22.5023
+  },
+  {
+    "county": "Oscoda",
+    "localUnit": "Greenwood TOWNSHIP",
+    "mils": 23.9666
+  },
+  {
+    "county": "Oscoda",
+    "localUnit": "Mentor TOWNSHIP",
+    "mils": 24.1926
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Bagley TOWNSHIP",
+    "mils": 18.7148
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Charlton TOWNSHIP",
+    "mils": 21.7771
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Chester TOWNSHIP",
+    "mils": 19.5584
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Corwith TOWNSHIP",
+    "mils": 20.3764
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Corwith TOWNSHIP - Vanderbilt",
+    "mils": 29.9584
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Dover TOWNSHIP",
+    "mils": 19.8004
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Elmira TOWNSHIP",
+    "mils": 20.5507
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Gaylord",
+    "mils": 40.2169
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Hayes TOWNSHIP",
+    "mils": 20.3664
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Livingston TOWNSHIP",
+    "mils": 19.8109
+  },
+  {
+    "county": "Otsego",
+    "localUnit": "Otsego Lake TOWNSHIP",
+    "mils": 25.6142
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Allendale TOWNSHIP",
+    "mils": 32.5448
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Blendon TOWNSHIP",
+    "mils": 28.8136
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Chester TOWNSHIP",
+    "mils": 31.934
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Coopersville",
+    "mils": 40.8698
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Crockery TOWNSHIP",
+    "mils": 32.0596
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Ferrysburg",
+    "mils": 28.6722
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Georgetown TOWNSHIP",
+    "mils": 27.1315
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Grand Haven",
+    "mils": 33.6617
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Grand Haven TOWNSHIP",
+    "mils": 25.5731
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Holland",
+    "mils": 42.4469
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Holland TOWNSHIP",
+    "mils": 31.8374
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Hudsonville",
+    "mils": 37.0688
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Jamestown TOWNSHIP",
+    "mils": 29.1894
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Olive TOWNSHIP",
+    "mils": 27.8179
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Park TOWNSHIP",
+    "mils": 29.9254
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Polkton TOWNSHIP",
+    "mils": 31.7411
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Port Sheldon TOWNSHIP",
+    "mils": 21.3276
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Robinson TOWNSHIP",
+    "mils": 22.4866
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Spring Lake TOWNSHIP",
+    "mils": 28.9809
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Spring Lake TOWNSHIP - Spring Lake",
+    "mils": 41.0181
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Tallmadge TOWNSHIP",
+    "mils": 29.5486
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Wright TOWNSHIP",
+    "mils": 30.6423
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Zeeland",
+    "mils": 37.6651
+  },
+  {
+    "county": "Ottawa",
+    "localUnit": "Zeeland TOWNSHIP",
+    "mils": 31.1487
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Allis TOWNSHIP",
+    "mils": 16.9411
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Bearinger TOWNSHIP",
+    "mils": 20.6731
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Belknap TOWNSHIP",
+    "mils": 20.6213
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Bismarck TOWNSHIP",
+    "mils": 20.5579
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Case TOWNSHIP",
+    "mils": 20.8885
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Case TOWNSHIP - Millersburg",
+    "mils": 27.5288
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Krakow TOWNSHIP",
+    "mils": 23.891
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Metz TOWNSHIP",
+    "mils": 21.6292
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Moltke TOWNSHIP",
+    "mils": 21.2855
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "North Allis TOWNSHIP",
+    "mils": 22.062
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Ocqueoc TOWNSHIP",
+    "mils": 19.585
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Onaway",
+    "mils": 37.7544
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Posen TOWNSHIP",
+    "mils": 21.1416
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Posen TOWNSHIP - Posen",
+    "mils": 25.3066
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Presque Isle TOWNSHIP",
+    "mils": 21.8801
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Pulawski TOWNSHIP",
+    "mils": 21.6456
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Rogers City",
+    "mils": 36.8567
+  },
+  {
+    "county": "Presque Isle",
+    "localUnit": "Rogers TOWNSHIP",
+    "mils": 21.2748
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Au Sable TOWNSHIP",
+    "mils": 25.9261
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Backus TOWNSHIP",
+    "mils": 22.2937
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Denton TOWNSHIP",
+    "mils": 25.8642
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Gerrish TOWNSHIP",
+    "mils": 27.8013
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Higgins TOWNSHIP",
+    "mils": 27.5889
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Higgins TOWNSHIP - Roscommon",
+    "mils": 39.8889
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Lake TOWNSHIP",
+    "mils": 25.0988
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Lyon TOWNSHIP",
+    "mils": 25.6421
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Markey TOWNSHIP",
+    "mils": 24.2203
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Nester TOWNSHIP",
+    "mils": 22.9337
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Richfield TOWNSHIP",
+    "mils": 27.4675
+  },
+  {
+    "county": "Roscommon",
+    "localUnit": "Roscommon TOWNSHIP",
+    "mils": 23.7614
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Albee TOWNSHIP",
+    "mils": 31.3182
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Birch Run TOWNSHIP",
+    "mils": 31.9375
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Birch Run TOWNSHIP - Birch Run",
+    "mils": 40.0882
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Blumfield TOWNSHIP",
+    "mils": 31.7158
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Blumfield TOWNSHIP - Reese",
+    "mils": 42.5027
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Brady TOWNSHIP",
+    "mils": 32.798
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Brady TOWNSHIP - Oakley",
+    "mils": 37.352
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Brant TOWNSHIP",
+    "mils": 34.0581
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Brant TOWNSHIP - St Charles",
+    "mils": 48.9556
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Bridgeport TOWNSHIP",
+    "mils": 35.067
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Buena Vista TOWNSHIP",
+    "mils": 43.059
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Carrollton TOWNSHIP",
+    "mils": 49.9614
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Chapin TOWNSHIP",
+    "mils": 37.7695
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Chesaning TOWNSHIP",
+    "mils": 33.8487
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Chesaning TOWNSHIP - Chesaning",
+    "mils": 54.4301
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Frankenmuth",
+    "mils": 40.6058
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Frankenmuth TOWNSHIP",
+    "mils": 33.582
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Fremont TOWNSHIP",
+    "mils": 32.3241
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "James TOWNSHIP",
+    "mils": 35.6129
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Jonesfield TOWNSHIP",
+    "mils": 36.0122
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Jonesfield TOWNSHIP - Merrill",
+    "mils": 52.0751
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Kochville TOWNSHIP",
+    "mils": 33.0438
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Lakefield TOWNSHIP",
+    "mils": 39.163
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Maple Grove TOWNSHIP",
+    "mils": 31.273
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Marion TOWNSHIP",
+    "mils": 38.8872
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Richland TOWNSHIP",
+    "mils": 36.9623
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Saginaw",
+    "mils": 56.628
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Saginaw TOWNSHIP",
+    "mils": 37.8907
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Saint Charles TOWNSHIP",
+    "mils": 34.2002
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Saint Charles TOWNSHIP - St Charles",
+    "mils": 49.0977
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Spaulding TOWNSHIP",
+    "mils": 31.81
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Swan Creek TOWNSHIP",
+    "mils": 34.5379
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Swan Creek TOWNSHIP - St Charles",
+    "mils": 49.0314
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Taymouth TOWNSHIP",
+    "mils": 30.3009
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Thomas TOWNSHIP",
+    "mils": 33.7089
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Tittabawassee TOWNSHIP",
+    "mils": 35.9082
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Zilwaukee",
+    "mils": 51.0526
+  },
+  {
+    "county": "Saginaw",
+    "localUnit": "Zilwaukee TOWNSHIP",
+    "mils": 34.2938
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Algonac",
+    "mils": 39.1029
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Berlin TOWNSHIP",
+    "mils": 25.3427
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Brockway TOWNSHIP",
+    "mils": 29.1269
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Burtchville TOWNSHIP",
+    "mils": 24.8139
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Casco TOWNSHIP",
+    "mils": 32.06
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "China TOWNSHIP",
+    "mils": 24.0549
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Clay TOWNSHIP",
+    "mils": 32.7778
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Clyde TOWNSHIP",
+    "mils": 25.9902
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Columbus TOWNSHIP",
+    "mils": 23.8225
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Cottrellville TOWNSHIP",
+    "mils": 25.279
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "East China TOWNSHIP",
+    "mils": 27.2757
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Emmett TOWNSHIP",
+    "mils": 27.5195
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Emmett TOWNSHIP - Emmett",
+    "mils": 35.7455
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Fort Gratiot TOWNSHIP",
+    "mils": 32.3222
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Grant TOWNSHIP",
+    "mils": 26.0292
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Greenwood TOWNSHIP",
+    "mils": 24.0266
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Ira TOWNSHIP",
+    "mils": 29.9683
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Kenockee TOWNSHIP",
+    "mils": 29.9156
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Kimball TOWNSHIP",
+    "mils": 31.16
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Lynn TOWNSHIP",
+    "mils": 25.2702
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Marine City",
+    "mils": 38.353
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Marysville",
+    "mils": 39.8595
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Memphis",
+    "mils": 44.585
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Mussey TOWNSHIP",
+    "mils": 27.6361
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Mussey TOWNSHIP - Capac",
+    "mils": 43.0547
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Port Huron",
+    "mils": 41.9826
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Port Huron TOWNSHIP",
+    "mils": 35.2245
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Richmond",
+    "mils": 42.6128
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Riley TOWNSHIP",
+    "mils": 29.081
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Saint Clair TOWNSHIP",
+    "mils": 23.5786
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "St. Clair",
+    "mils": 39.4839
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Wales TOWNSHIP",
+    "mils": 30.4981
+  },
+  {
+    "county": "Saint Clair",
+    "localUnit": "Yale",
+    "mils": 46.7304
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Burr Oak TOWNSHIP",
+    "mils": 24.771
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Burr Oak TOWNSHIP - Burr Oak",
+    "mils": 49.3932
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Colon TOWNSHIP",
+    "mils": 27.1125
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Colon TOWNSHIP - Colon",
+    "mils": 41.9177
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Constantine TOWNSHIP",
+    "mils": 27.81
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Constantine TOWNSHIP - Constantine",
+    "mils": 41.81
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Fabius TOWNSHIP",
+    "mils": 25.1884
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Fawn River TOWNSHIP",
+    "mils": 32.278
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Florence TOWNSHIP",
+    "mils": 28.6801
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Flowerfield TOWNSHIP",
+    "mils": 22.7506
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Leonidas TOWNSHIP",
+    "mils": 29.9334
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Lockport TOWNSHIP",
+    "mils": 29.864
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Lockport TOWNSHIP - Centreville",
+    "mils": 43.8746
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Mendon TOWNSHIP",
+    "mils": 32.5462
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Mendon TOWNSHIP - Mendon",
+    "mils": 41.6103
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Mottville TOWNSHIP",
+    "mils": 26.884
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Nottawa TOWNSHIP",
+    "mils": 31.927
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Nottawa TOWNSHIP - Centreville",
+    "mils": 45.9376
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Park TOWNSHIP",
+    "mils": 31.2517
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Sherman TOWNSHIP",
+    "mils": 25.0255
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Sturgis",
+    "mils": 44.7982
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Sturgis TOWNSHIP",
+    "mils": 30.278
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "Three Rivers",
+    "mils": 45.4632
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "White Pigeon TOWNSHIP",
+    "mils": 26.326
+  },
+  {
+    "county": "Saint Joseph",
+    "localUnit": "White Pigeon TOWNSHIP - White Pigeon",
+    "mils": 36.4962
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Argyle TOWNSHIP",
+    "mils": 22.0637
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Austin TOWNSHIP",
+    "mils": 28.0722
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Bridgehampton TOWNSHIP",
+    "mils": 25.0515
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Bridgehampton TOWNSHIP - Carsonville",
+    "mils": 38.8599
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Brown City",
+    "mils": 42.7922
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Buel TOWNSHIP",
+    "mils": 23.9714
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Croswell",
+    "mils": 39.0051
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Custer TOWNSHIP",
+    "mils": 20.5004
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Delaware TOWNSHIP",
+    "mils": 21.7959
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Delaware TOWNSHIP - Forestville",
+    "mils": 35.5384
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Elk TOWNSHIP",
+    "mils": 23.1104
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Elk TOWNSHIP - Peck",
+    "mils": 37.1857
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Elmer TOWNSHIP",
+    "mils": 21.3367
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Evergreen TOWNSHIP",
+    "mils": 26.6775
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Flynn TOWNSHIP",
+    "mils": 26.0984
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Forester TOWNSHIP",
+    "mils": 19.5912
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Fremont TOWNSHIP",
+    "mils": 24.0091
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Greenleaf TOWNSHIP",
+    "mils": 24.6244
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Lamotte TOWNSHIP",
+    "mils": 25.6054
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Lexington TOWNSHIP",
+    "mils": 25.3028
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Lexington TOWNSHIP - Lexington",
+    "mils": 34.1265
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Maple Valley TOWNSHIP",
+    "mils": 26.3811
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Marion TOWNSHIP",
+    "mils": 21.5104
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Marion TOWNSHIP - Deckerville",
+    "mils": 40.1163
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Marlette",
+    "mils": 35.6178
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Marlette TOWNSHIP",
+    "mils": 24.1603
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Minden TOWNSHIP",
+    "mils": 22.4049
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Minden TOWNSHIP - Minden City",
+    "mils": 40.5198
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Moore TOWNSHIP",
+    "mils": 22.1341
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Sandusky",
+    "mils": 42.1849
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Sanilac TOWNSHIP",
+    "mils": 23.7478
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Sanilac TOWNSHIP - Port Sanilac",
+    "mils": 34.6655
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Speaker TOWNSHIP",
+    "mils": 26.9053
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Speaker TOWNSHIP - Melvin",
+    "mils": 33.9753
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Washington TOWNSHIP",
+    "mils": 23.1192
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Washington TOWNSHIP - Applegate",
+    "mils": 35.2303
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Washington TOWNSHIP - Carsonville",
+    "mils": 36.9275
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Watertown TOWNSHIP",
+    "mils": 25.0828
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Wheatland TOWNSHIP",
+    "mils": 20.9843
+  },
+  {
+    "county": "Sanilac",
+    "localUnit": "Worth TOWNSHIP",
+    "mils": 23.8959
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Doyle TOWNSHIP",
+    "mils": 25.097
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Germfask TOWNSHIP",
+    "mils": 27.7047
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Hiawatha TOWNSHIP",
+    "mils": 22.0446
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Inwood TOWNSHIP",
+    "mils": 22.9899
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Manistique",
+    "mils": 43.3346
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Manistique TOWNSHIP",
+    "mils": 23.2465
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Mueller TOWNSHIP",
+    "mils": 23.3346
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Seney TOWNSHIP",
+    "mils": 22.4536
+  },
+  {
+    "county": "Schoolcraft",
+    "localUnit": "Thompson TOWNSHIP",
+    "mils": 24.0803
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Antrim TOWNSHIP",
+    "mils": 25.3602
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Bennington TOWNSHIP",
+    "mils": 27.0486
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Burns TOWNSHIP",
+    "mils": 26.0045
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Burns TOWNSHIP - Byron",
+    "mils": 35.4701
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Caledonia TOWNSHIP",
+    "mils": 25.2044
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Corunna",
+    "mils": 40.1319
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Durand",
+    "mils": 53.9217
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Fairfield TOWNSHIP",
+    "mils": 30.488
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Hazelton TOWNSHIP",
+    "mils": 26.7888
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Hazelton TOWNSHIP - New Lothrop",
+    "mils": 43.8692
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Laingsburg",
+    "mils": 52.1883
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Middlebury TOWNSHIP",
+    "mils": 31.945
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "New Haven TOWNSHIP",
+    "mils": 27.597
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Ovid",
+    "mils": 27.2527
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Owosso",
+    "mils": 41.919
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Owosso TOWNSHIP",
+    "mils": 29.9625
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Perry",
+    "mils": 43.6876
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Perry TOWNSHIP",
+    "mils": 29.8595
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Perry TOWNSHIP - Morrice",
+    "mils": 42.8318
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Rush TOWNSHIP",
+    "mils": 28.8448
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Sciota TOWNSHIP",
+    "mils": 33.6593
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Shiawassee TOWNSHIP",
+    "mils": 25.3476
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Shiawassee TOWNSHIP - Bancroft",
+    "mils": 38.6781
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Venice TOWNSHIP",
+    "mils": 26.0009
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Venice TOWNSHIP - Lennon",
+    "mils": 40.8099
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Vernon TOWNSHIP",
+    "mils": 25.7362
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Vernon TOWNSHIP - Vernon",
+    "mils": 36.6557
+  },
+  {
+    "county": "Shiawassee",
+    "localUnit": "Woodhull TOWNSHIP",
+    "mils": 32.9524
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Akron TOWNSHIP",
+    "mils": 26.7161
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Akron TOWNSHIP - Akron",
+    "mils": 40.6073
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Almer TOWNSHIP",
+    "mils": 26.8128
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Arbela TOWNSHIP",
+    "mils": 30.055
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Caro",
+    "mils": 44.213
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Columbia TOWNSHIP",
+    "mils": 28.0637
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Columbia TOWNSHIP - Unionville",
+    "mils": 43.8944
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Dayton TOWNSHIP",
+    "mils": 26.4393
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Denmark TOWNSHIP",
+    "mils": 29.6694
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Denmark TOWNSHIP - Reese",
+    "mils": 38.6643
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Elkland TOWNSHIP",
+    "mils": 26.5239
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Elkland TOWNSHIP - Cass City",
+    "mils": 44.6088
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Ellington TOWNSHIP",
+    "mils": 30.7031
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Elmwood TOWNSHIP",
+    "mils": 29.9872
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Elmwood TOWNSHIP - Gagetown",
+    "mils": 51.5144
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Fairgrove TOWNSHIP",
+    "mils": 26.7861
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Fairgrove TOWNSHIP - Akron",
+    "mils": 40.6773
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Fairgrove TOWNSHIP - Fairgrove",
+    "mils": 41.24
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Fremont TOWNSHIP",
+    "mils": 26.4549
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Fremont TOWNSHIP - Mayville",
+    "mils": 41.5688
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Gilford TOWNSHIP",
+    "mils": 25.7499
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Indianfields TOWNSHIP",
+    "mils": 32.2474
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Juniata TOWNSHIP",
+    "mils": 26.5477
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Kingston TOWNSHIP",
+    "mils": 25.9049
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Kingston TOWNSHIP - Kingston",
+    "mils": 42.2269
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Koylton TOWNSHIP",
+    "mils": 27.6093
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Koylton TOWNSHIP - Kingston",
+    "mils": 44.1312
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Millington TOWNSHIP",
+    "mils": 26.9922
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Millington TOWNSHIP - Millington",
+    "mils": 38.9712
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Novesta TOWNSHIP",
+    "mils": 27.1416
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Tuscola TOWNSHIP",
+    "mils": 26.7436
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Vassar",
+    "mils": 39.494
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Vassar TOWNSHIP",
+    "mils": 24.647
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Watertown TOWNSHIP",
+    "mils": 23.4512
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Wells TOWNSHIP",
+    "mils": 29.0537
+  },
+  {
+    "county": "Tuscola",
+    "localUnit": "Wisner TOWNSHIP",
+    "mils": 26.7268
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Almena TOWNSHIP",
+    "mils": 37.057
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Antwerp TOWNSHIP",
+    "mils": 32.7711
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Antwerp TOWNSHIP - Lawton",
+    "mils": 49.8726
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Antwerp TOWNSHIP - Mattawan",
+    "mils": 43.5149
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Antwerp TOWNSHIP - Paw Paw",
+    "mils": 52.6113
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Arlington TOWNSHIP",
+    "mils": 32.2404
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Bangor",
+    "mils": 49.4105
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Bangor TOWNSHIP",
+    "mils": 35.2376
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Bloomingdale TOWNSHIP",
+    "mils": 35.1524
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Bloomingdale TOWNSHIP - Bloomingdale",
+    "mils": 46.7297
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Columbia TOWNSHIP",
+    "mils": 34.2798
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Columbia TOWNSHIP - Breedsville",
+    "mils": 40.1377
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Covert TOWNSHIP",
+    "mils": 34.7274
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Decatur TOWNSHIP",
+    "mils": 36.8795
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Decatur TOWNSHIP - Decatur",
+    "mils": 53.0224
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Geneva TOWNSHIP",
+    "mils": 32.7397
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Gobles",
+    "mils": 50.6292
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Hamilton TOWNSHIP",
+    "mils": 37.1123
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Hartford",
+    "mils": 46.2424
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Hartford TOWNSHIP",
+    "mils": 32.7344
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Keeler TOWNSHIP",
+    "mils": 27.6806
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Lawrence TOWNSHIP",
+    "mils": 36.9761
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Lawrence TOWNSHIP - Lawrence",
+    "mils": 54.2042
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Paw Paw TOWNSHIP",
+    "mils": 33.5638
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Paw Paw TOWNSHIP - Paw Paw",
+    "mils": 54.3838
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Pine Grove TOWNSHIP",
+    "mils": 37.8576
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Porter TOWNSHIP",
+    "mils": 34.0149
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "South Haven",
+    "mils": 43.2429
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "South Haven TOWNSHIP",
+    "mils": 28.6752
+  },
+  {
+    "county": "Van Buren",
+    "localUnit": "Waverly TOWNSHIP",
+    "mils": 31.0128
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Ann Arbor",
+    "mils": 53.5682
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Ann Arbor TOWNSHIP",
+    "mils": 38.1168
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Ann Arbor TOWNSHIP - Barton Hills",
+    "mils": 49.6168
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Augusta TOWNSHIP",
+    "mils": 34.069
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Bridgewater TOWNSHIP",
+    "mils": 32.6323
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Chelsea",
+    "mils": 47.5487
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Dexter",
+    "mils": 49.7262
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Dexter TOWNSHIP",
+    "mils": 36.9529
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Freedom TOWNSHIP",
+    "mils": 32.3034
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Lima TOWNSHIP",
+    "mils": 35.0459
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Lodi TOWNSHIP",
+    "mils": 35.8332
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Lyndon TOWNSHIP",
+    "mils": 37.8401
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Manchester TOWNSHIP",
+    "mils": 33.3425
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Manchester TOWNSHIP - Manchester",
+    "mils": 0
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Milan",
+    "mils": 51.3037
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Northfield TOWNSHIP",
+    "mils": 41.9595
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Pittsfield TOWNSHIP",
+    "mils": 40.7781
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Salem TOWNSHIP",
+    "mils": 32.9754
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Saline",
+    "mils": 50.1185
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Saline TOWNSHIP",
+    "mils": 33.1823
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Scio TOWNSHIP",
+    "mils": 37.0896
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Sharon TOWNSHIP",
+    "mils": 31.3278
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Superior TOWNSHIP",
+    "mils": 40.0108
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Sylvan TOWNSHIP",
+    "mils": 35.2039
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Webster TOWNSHIP",
+    "mils": 37.2401
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "York TOWNSHIP",
+    "mils": 32.3837
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Ypsilanti",
+    "mils": 65.0406
+  },
+  {
+    "county": "Washtenaw",
+    "localUnit": "Ypsilanti TOWNSHIP",
+    "mils": 48.7669
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Allen Park",
+    "mils": 60.6744
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Belleville",
+    "mils": 49.8003
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Brownstown TOWNSHIP",
+    "mils": 44.5638
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Canton TOWNSHIP",
+    "mils": 39.9474
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Dearborn",
+    "mils": 53.8285
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Dearborn Heights",
+    "mils": 48.0183
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Detroit",
+    "mils": 67.9464
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Ecorse",
+    "mils": 98.1279
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Flat Rock",
+    "mils": 54.5925
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Garden City",
+    "mils": 56.0859
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Gibraltar",
+    "mils": 51.4601
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Grosse Ile TOWNSHIP",
+    "mils": 42.9032
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Grosse Pointe",
+    "mils": 50.7467
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Grosse Pointe Farms",
+    "mils": 50.5465
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Grosse Pointe Park",
+    "mils": 53.0627
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Grosse Pointe Shores Village",
+    "mils": 51.8768
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Grosse Pointe Woods",
+    "mils": 54.8562
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Hamtramck",
+    "mils": 51.4215
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Harper Woods",
+    "mils": 92.496
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Highland Park",
+    "mils": 68.6457
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Huron TOWNSHIP",
+    "mils": 43.1127
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Inkster",
+    "mils": 53.9529
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Lincoln Park",
+    "mils": 54.5092
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Livonia",
+    "mils": 37.0185
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Melvindale",
+    "mils": 70.8454
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Northville",
+    "mils": 42.9967
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Northville TOWNSHIP",
+    "mils": 35.7081
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Plymouth",
+    "mils": 41.8512
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Plymouth TOWNSHIP",
+    "mils": 32.7964
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Redford TOWNSHIP",
+    "mils": 52.6526
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "River Rouge",
+    "mils": 82.8622
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Riverview",
+    "mils": 53.4579
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Rockwood",
+    "mils": 50.6355
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Romulus",
+    "mils": 52.715
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Southgate",
+    "mils": 58.7197
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Sumpter TOWNSHIP",
+    "mils": 32.3978
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Taylor",
+    "mils": 50.3059
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Trenton",
+    "mils": 54.4818
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Van Buren TOWNSHIP",
+    "mils": 39.9675
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Wayne",
+    "mils": 54.1366
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Westland",
+    "mils": 50.7892
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Woodhaven",
+    "mils": 51.312
+  },
+  {
+    "county": "Wayne",
+    "localUnit": "Wyandotte",
+    "mils": 53.8324
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Antioch TOWNSHIP",
+    "mils": 33.4656
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Antioch TOWNSHIP - Mesick",
+    "mils": 39.0219
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Boon TOWNSHIP",
+    "mils": 31.8815
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Boon TOWNSHIP - Harrietta",
+    "mils": 38.8815
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Cadillac",
+    "mils": 44.7743
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Cedar Creek TOWNSHIP",
+    "mils": 31.6727
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Cherry Grove TOWNSHIP",
+    "mils": 32.3103
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Clam Lake TOWNSHIP",
+    "mils": 31.4837
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Colfax TOWNSHIP",
+    "mils": 30.1043
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Greenwood TOWNSHIP",
+    "mils": 21.5945
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Hanover TOWNSHIP",
+    "mils": 28.8887
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Hanover TOWNSHIP - Buckley",
+    "mils": 37.2551
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Haring TOWNSHIP",
+    "mils": 30.6952
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Henderson TOWNSHIP",
+    "mils": 30.0254
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Liberty TOWNSHIP",
+    "mils": 31.3715
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Manton",
+    "mils": 48.0495
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Selma TOWNSHIP",
+    "mils": 30.3516
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Slagle TOWNSHIP",
+    "mils": 30.4344
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Slagle TOWNSHIP - Harrietta",
+    "mils": 37.4344
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "South Branch TOWNSHIP",
+    "mils": 32.2006
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Springville TOWNSHIP",
+    "mils": 28.0013
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Springville TOWNSHIP - Mesick",
+    "mils": 39.2136
+  },
+  {
+    "county": "Wexford",
+    "localUnit": "Wexford TOWNSHIP",
+    "mils": 26.7192
+  }
+]

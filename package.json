@@ -1,0 +1,27 @@
+{
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": "^12.20.0 || ^14.13.1 || >=16.0.0"
+  },
+  "scripts": {
+    "start": "tsx watch index.ts",
+    "browser": "browser-sync start --proxy \"localhost:5500\" --files \"public/**/*.*\"",
+    "fetch": "tsx fetch-data.ts",
+    "process": "tsx process.ts"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.1",
+    "cheerio": "^1.1.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^25.0.7",
+    "browser-sync": "^3.0.4",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

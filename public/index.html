@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Michigan Property Tax Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        /* 2. Set map height */
+        #map { height: 100vh; margin: 0; }
+        body { margin: 0; }
+        #slider-container {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: white;
+            padding: 10px;
+            z-index: 1000;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.3);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #slider-value {
+            width: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="map"></div>
+    <div id="slider-container">
+        <label>Filter Mils: <input type="number" id="slider-value"/></label>
+        <input type="range" id="mils-slider" min="0" max="100" value="100" step="1"/>
+    </div>
+
+    <script>
+        var allData = null;
+        var citiesLayer = null;
+        var townshipsLayer = null;
+        const myRenderer = L.canvas({ padding: 0.5 });
+        var map = L.map('map').setView([0, 0], 2);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        function debounce(func, wait) {
+            let timeout;
+            return function(...args) {
+                clearTimeout(timeout);
+                timeout = setTimeout(() => func.apply(this, args), wait);
+            };
+        }
+
+        function renderMap(filterValue) {
+            if (citiesLayer) {
+                map.removeLayer(citiesLayer);
+            }
+            if (townshipsLayer) {
+                map.removeLayer(townshipsLayer);
+            }
+
+            townshipsLayer = L.geoJSON(allData[0], {
+                renderer: myRenderer,
+                filter: (feature) => {
+                    var featureMils = feature.properties.mils;
+                    return featureMils !== 'N/A' && featureMils <= filterValue;
+                },
+                style: (feature) => {
+                    return { color: feature.properties.color, fillColor: feature.properties.color };
+                },
+                onEachFeature: (feature, layer) => {
+                    if (feature.properties && feature.properties.Name) {
+                        const popupContent = `${feature.properties.county} - ${feature.properties.Name} Township\nMils: ${feature.properties.mils}`;
+                        layer.bindPopup(popupContent);
+                        // layer.bindTooltip(''+feature.properties.mils, {
+                        //     permanent: true,
+                        //     direction: 'top',
+                        // });
+                        layer.bindTooltip(popupContent, {
+                            permanent: false,
+                            direction: 'center',
+                        });
+                    }
+                },
+            }).addTo(map);
+
+            citiesLayer = L.geoJSON(allData[1], {
+                renderer: myRenderer,
+                filter: (feature) => {
+                    var featureMils = feature.properties.mils;
+                    return featureMils !== 'N/A' && featureMils <= filterValue;
+                },
+                style: (feature) => {
+                    // return { color: 'lime', fillColor: 'lime' }
+                    return { color: feature.properties.color, fillColor: feature.properties.color };
+                },
+                onEachFeature: (feature, layer) => {
+                    if (feature.properties && feature.properties.Name) {
+                        const popupContent = `${feature.properties.Name}\nMils: ${feature.properties.mils}`;
+                        layer.bindPopup(popupContent);
+                        layer.bindTooltip(popupContent, {
+                            permanent: false,
+                            direction: 'center',
+                        });
+                    }
+
+                },
+            }).addTo(map);
+                
+        }
+
+        Promise.all([
+            fetch('City.geojson').then(r => r.json()),
+            fetch('Townships_with_Counties.geojson').then(r => r.json()),
+            fetch('mils.json').then(r => r.json()),
+        ])
+            .then(([cities, townships, mils]) => {
+                allData = [townships, cities];
+                const maxMils = Math.min(50, Math.max(...mils.map(mil => mil.mils)));
+                const minMils = Math.min(...mils.map(mil => mil.mils));
+                const highBreakpoint = 35;
+                const midBreakpoint = 20;
+                const getColor = (mils) => {
+                    const ratio = (mils - minMils) / (maxMils - minMils);
+                    let red, green;
+                    if (mils >= highBreakpoint) {
+                        red = 255;
+                        green = Math.floor(255 * (1 - (mils - highBreakpoint) / 10));
+                    } else if (mils >= midBreakpoint) {
+                        red = Math.floor(255 * (mils - midBreakpoint) / 15);
+                        green = 255;
+                    } else {
+                        red = 0;
+                        green = Math.floor(255 * (mils / midBreakpoint));
+                    }
+                    return `rgb(${red},${green},0)`;
+                };
+                townships.features.forEach(feature => {
+                    let countyName = feature.properties.county;
+                    let name = feature.properties.Name;
+                    if (name === 'Pleasant View') {
+                        name = 'Pleasantview';
+                    } else if (name === 'Bismark') {
+                        name = 'Bismarck';
+                    } else if (name === 'Mt Morris') {
+                        name = 'Mount Morris';
+                    } else if (name === 'Mt Haley') {
+                        name = 'Mount Haley';
+                    } else if (name === 'Fairhaven') {
+                        name = 'Fair Haven';
+                    } else if (name === 'White Water') {
+                        name = 'Whitewater';
+                    } else if (name === 'St Charles') {
+                        name = 'Saint Charles';
+                    } else if (name === 'St Ignace') {
+                        name = 'Saint Ignace';
+                    } else if (name === 'St Clair') {
+                        name = 'Saint Clair';
+                    } else if (name === 'St James') {
+                        name = 'Saint James';
+                    } else if (name === 'St Joseph') {
+                        name = 'Saint Joseph';
+                    } else if (name === 'New Field') {
+                        name = 'Newfield';
+                    } else if (name === 'Clay Banks') {
+                        name = 'Claybanks';
+                    } else if (name === 'Cold Springs') {
+                        name = 'Coldsprings';
+                    } else if (name === 'Gunplain') {
+                        name = 'Gun Plain';
+                    } else if (name === 'Lanse') {
+                        name = 'L\'anse';
+                    } else if (name === 'Fairplain') {
+                        name = 'Fairplains';
+                    } else if (countyName === 'Manistee' && name === 'Bear Lake') {
+                        name = 'Bear lake';
+                    }
+                    if (countyName === 'St. Joseph') {
+                        countyName = 'Saint Joseph';
+                    } else if (countyName === 'St. Clair') {
+                        countyName = 'Saint Clair';
+                    }
+                    const mil = mils.find(mil => mil.county === countyName && mil.localUnit === name + ' TOWNSHIP');
+                    if (countyName === 'Manistee' && name === 'Bear Lake') {
+                        console.log('cant find bear lake why')
+                    }
+                    if (!mil) {
+                        console.log('No mil found for', name);
+                    }
+                    // feature.properties.county = mil.county;
+                    feature.properties.mils = mil ? mil.mils : 'N/A';
+                    feature.properties.color = mil ? getColor(mil.mils) : 'gray';
+                });
+                cities.features.forEach(feature => {
+                    let name = feature.properties.Name;
+                    if (name === 'The Village of Grosse Pointe Shores A Michigan City') {
+                        name = 'Grosse Pointe Shores Village';
+                    } else if (name.startsWith('St ') && name !== 'St Louis' && name !== 'St Johns' && name !== 'St Clair') {
+                        name = name.replace('St ', 'Saint ');
+                    } else if (name.startsWith('Mt ')) {
+                        name = name.replace('Mt ', 'Mount ');
+                    } else if (name === 'Village of Clarkston') {
+                        name = 'Clarkston';
+                    } else if (name === 'Orchard Lake Village') {
+                        name = 'Orchard Lake';
+                    } else if (name === 'McBain') {
+                        name = 'Mcbain';
+                    } else if (name === 'Sault Ste Marie') {
+                        name = 'Sault Sainte Marie';
+                    } else if (name === 'St Clair') {
+                        name = 'Saint Clair Shores';
+                    }
+                    const mil = mils.find(mil => mil.localUnit===(name));
+                    if (!mil) {
+                        console.log('No mil found for', name);
+                    }
+                    // feature.properties.county = mil.county;
+                    feature.properties.mils = mil ? mil.mils : 'N/A';
+                    feature.properties.color = mil ? getColor(mil.mils) : 'gray';
+                });
+
+                // max mils of cities features mils
+                console.log('Max mils of cities:', Math.max(...cities.features.map(f => typeof f.properties.mils === 'number' ? f.properties.mils : 0)));
+                // city with highest mils
+                const cityWithHighestMils = cities.features.reduce((max, feature) => {
+                    const mils = typeof feature.properties.mils === 'number' ? feature.properties.mils : 0;
+                    return mils > max.mils ? { name: feature.properties.Name, mils } : max;
+                }, { name: null, mils: 0 });
+                console.log('City with highest mils:', cityWithHighestMils);
+
+                renderMap(100);
+                map.fitBounds(townshipsLayer.getBounds());
+            })
+            .catch(err => console.error("Error loading GeoJSON:", err));
+        let slider = document.getElementById('mils-slider');
+        let sliderValue = document.getElementById('slider-value');
+        sliderValue.value = slider.value;
+        const onSliderChange = debounce((value) => {
+            if (allData) {
+                renderMap(value);
+            }
+        }, 50);
+        slider.addEventListener('input', (e) => {
+            const val = parseInt(e.target.value);
+            sliderValue.value = val;
+            onSliderChange(val);
+        });
+        sliderValue.addEventListener('input', (e) => {
+            let val = parseInt(e.target.value);
+            if (isNaN(val)) {
+                val = 0;
+            } else if (val < 0) {
+                val = 0;
+            } else if (val > 100) {
+                val = 100;
+            }
+            slider.value = val;
+            e.target.value = val;
+            onSliderChange(val);
+        });
+    </script>
+</body>
+</html>
