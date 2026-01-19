@@ -1,4 +1,5 @@
 {
+  "version": "1.2.1",
   "type": "module",
   "exports": "./index.js",
   "engines": {
@@ -8,7 +9,8 @@
     "start": "tsx watch index.ts",
     "browser": "browser-sync start --proxy \"localhost:5500\" --files \"public/**/*.*\"",
     "fetch": "tsx fetch-data.ts",
-    "process": "tsx process.ts"
+    "process": "tsx process.ts",
+    "deploy": "tsx scripts/deploy.ts"
   },
   "dependencies": {
     "@turf/turf": "^7.3.1",
